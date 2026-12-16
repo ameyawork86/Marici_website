@@ -1,0 +1,703 @@
+{
+  "name": "tieto",
+  "url": "https://www.tieto.com/en/",
+  "status": 200,
+  "title": "We are Tieto",
+  "text": "Skip to main content\nGlobal (English)\nSearch\nContact us\nMenu\n\nWe are Tieto\n\nWe are unlocking lasting impact\n\nBy deeply understanding our customers and acting with intent, we turn ideas into results and potential into progress.\n\nRead more about us\nPause\nExplore knowledge, careers, and opportunities across Tieto in one search\nWhat are Tieto’s main business areas? \nDoes Tieto have ag\nSearch\n\nSearch powered by Findwise, part of Tieto. | AI is here to support your search, not replace your thinking. Take a moment to review key facts and ensure accuracy. Please do not enter any personal data in the chat. Privacy in AI search\n\nWe’re proud to work with and for the best in many industries!\n\nCase stories\n\nExplore through our customers how their work-life has been simplified, digitalized and improved together with us.\nGeldmaat\nGeldmaat: an efficient nationwide ATM network for the Netherlands\nRead more\nNG Nordic\nNG Nordic consolidates its data landscape in Databricks\nRead more\nMajor Nordic bank\nPhased European ATM modernization for a major Nordic bank\nRead more\nPorsgrunn Municipality\nHow digital workforce planning is changing everyday work in Porsgrunn Municipality\nRead more\nNorway’s Central Health Region\nFrom paper to precision: How Helse Midt-Norge streamlined workforce planning across the entire health region\nRead more\nHöör Municapality\nHow Höör Municipality improves documentation quality with mobile AI support\nRead more\nImpactful, trusted, and scalable AI\n\nMore people are using AI – but is it improving your business? At Tieto, we connect AI with data, software, and industry expertise to help you turn AI adoption into measurable business value. Use our lessons on building impactful, trusted, and scalable AI to help you move from pilots to real outcomes.\n\nRead more\nNews and releases\nPress release / 11 December 2026\nTieto Tech Consulting selected as an AI development partner for the Finnish Tax Administration\nRead more\nPress release / 9 December 2026\n32 Norwegian municipalities choose Tieto Caretech as their new EHR provider\nRead more\nNews / 7 December 2026\nTieto continues preparations for post-quantum cryptography\nRead more\nPress release / 30 November 2026\nVänersborg Municipality in Sweden uses AI support from Tieto to strengthen conversations between social workers and individuals\nRead more\nRead the latest news\nContact us\nWould you like to hear more about our services?\n\nSend us a message and we’ll get back to you as soon as possible.\n\nSend us a message\nWhat we do\nAI and data\nSoftware products\nSoftware development\nCloud\nDesign and consulting\nIndustries\nAutomotive\nEnergy\nFinancial services\nHealth and social care\nManufacturing\nPaper and fibre\nPublic sector\nTelecom\nAbout Tieto\nAbout us\nSustainability\nTrending\nCareers\nInvestors\nEvents\nNews\nOur insights\nOffice locations\nBusiness Units\nTieto Banktech\nTieto Caretech\nTieto Indtech\nTieto Tech Consulting\nInformation\nInformation for suppliers\nInformation for customers\nCertification and assurance\nData act addendum\nGlobal (English)\nPrivacy notice\nLegal notice\nCookie notice\nCookie settings\n©2026\nTieto\nLinkedIn\nInstagram\nYouTube\nWe use cookies\nBy clicking ‘Accept all cookies’, you consent to the use of cookies on your device to enhance site navigation, analyze site usage, assist in our marketing efforts, and personalize advertisements. Please click on ‘Cookie settings’ to manage your preferences or consent to the specific purposes that you choose. Cookie notice\nAccept all cookies\nReject all\nCookie settings",
+  "headings": [
+    {
+      "text": "AI Search",
+      "font": "\"Tieto Sans\", sans-serif",
+      "size": "24px",
+      "weight": "400",
+      "color": "rgb(53, 49, 207)"
+    },
+    {
+      "text": "We are unlocking lasting impact",
+      "font": "\"Tieto Sans\", sans-serif",
+      "size": "96px",
+      "weight": "400",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "text": "Explore knowledge, careers, and opportunities across Tieto in one search",
+      "font": "\"Tieto Sans\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "text": "We’re proud to work with and for the best in many industries!",
+      "font": "\"Tieto Sans\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "color": "rgb(53, 49, 207)"
+    },
+    {
+      "text": "Explore through our customers how their work-life has been simplified, digitalized and improved together with us.",
+      "font": "\"Tieto Sans\", sans-serif",
+      "size": "48px",
+      "weight": "400",
+      "color": "rgb(53, 49, 207)"
+    },
+    {
+      "text": "Impactful, trusted, and scalable AI",
+      "font": "\"Tieto Sans\", sans-serif",
+      "size": "48px",
+      "weight": "400",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "text": "News and releases",
+      "font": "\"Tieto Sans\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "color": "rgb(2, 30, 87)"
+    },
+    {
+      "text": "Would you like to hear more about our services?",
+      "font": "\"Tieto Sans\", sans-serif",
+      "size": "64px",
+      "weight": "400",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "text": "",
+      "font": "\"Tieto Sans\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "color": "rgb(2, 30, 87)"
+    },
+    {
+      "text": "We use cookies",
+      "font": "\"Tieto Sans\", sans-serif",
+      "size": "32px",
+      "weight": "400",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "text": "Cookie settings",
+      "font": "\"Tieto Sans\", sans-serif",
+      "size": "16px",
+      "weight": "700",
+      "color": "rgb(255, 255, 255)"
+    }
+  ],
+  "body": {
+    "font": "\"Tieto Sans\", sans-serif",
+    "background": "rgb(252, 250, 247)"
+  },
+  "links": [
+    {
+      "text": "Skip to main content",
+      "href": "https://www.tieto.com/en/#main"
+    },
+    {
+      "text": "Contact us",
+      "href": "https://www.tieto.com/en/contact-us/"
+    },
+    {
+      "text": "Privacy in AI search",
+      "href": "https://www.tieto.com/en/privacy/"
+    },
+    {
+      "text": "What we do",
+      "href": "https://www.tieto.com/en/what-we-do/"
+    },
+    {
+      "text": "AI and data",
+      "href": "https://www.tieto.com/en/what-we-do/ai-and-data/"
+    },
+    {
+      "text": "Software products",
+      "href": "https://www.tieto.com/en/what-we-do/software-products/"
+    },
+    {
+      "text": "Software development",
+      "href": "https://www.tieto.com/en/what-we-do/software-development/"
+    },
+    {
+      "text": "Cloud",
+      "href": "https://www.tieto.com/en/what-we-do/cloud/"
+    },
+    {
+      "text": "Design and consulting",
+      "href": "https://www.tieto.com/en/what-we-do/design-and-consulting/"
+    },
+    {
+      "text": "Industries",
+      "href": "https://www.tieto.com/en/industries/"
+    },
+    {
+      "text": "Automotive",
+      "href": "https://www.tieto.com/en/industries/automotive/"
+    },
+    {
+      "text": "Energy",
+      "href": "https://www.tieto.com/en/industries/energy/"
+    },
+    {
+      "text": "Financial services",
+      "href": "https://www.tieto.com/en/industries/financial-services/"
+    },
+    {
+      "text": "Health and social care",
+      "href": "https://www.tieto.com/en/industries/health/"
+    },
+    {
+      "text": "Manufacturing",
+      "href": "https://www.tieto.com/en/industries/manufacturing/"
+    },
+    {
+      "text": "Paper and fibre",
+      "href": "https://www.tieto.com/en/industries/paper-and-fibre/"
+    },
+    {
+      "text": "Public sector",
+      "href": "https://www.tieto.com/en/industries/public-sector/"
+    },
+    {
+      "text": "Telecom",
+      "href": "https://www.tieto.com/en/industries/telecom/"
+    },
+    {
+      "text": "About us",
+      "href": "https://www.tieto.com/en/about-us/"
+    },
+    {
+      "text": "Sustainability",
+      "href": "https://www.tieto.com/en/sustainability/"
+    },
+    {
+      "text": "Societal engagements",
+      "href": "https://www.tieto.com/en/about-us/societal-engagements/"
+    },
+    {
+      "text": "Careers",
+      "href": "https://careers.tieto.com/"
+    },
+    {
+      "text": "Investors",
+      "href": "https://www.tieto.com/en/investors/"
+    },
+    {
+      "text": "Newsroom",
+      "href": "https://www.tieto.com/en/newsroom/"
+    },
+    {
+      "text": "Media library",
+      "href": "https://brand.tieto.com/d/1GVD9EuP68Sw"
+    },
+    {
+      "text": "Subscribe to releases",
+      "href": "https://www.tieto.com/en/newsroom/subscribe-to-releases/"
+    },
+    {
+      "text": "Trending",
+      "href": "https://www.tieto.com/en/trending/"
+    },
+    {
+      "text": "Customer cases",
+      "href": "https://www.tieto.com/en/cases/"
+    },
+    {
+      "text": "Insights",
+      "href": "https://www.tieto.com/en/insights/"
+    },
+    {
+      "text": "Events",
+      "href": "https://www.tieto.com/en/events/"
+    },
+    {
+      "text": "Tieto Banktech",
+      "href": "https://www.tieto.com/en/banktech/"
+    },
+    {
+      "text": "Tieto Caretech",
+      "href": "https://www.tieto.com/en/caretech/"
+    },
+    {
+      "text": "Tieto Indtech",
+      "href": "https://www.tieto.com/en/indtech/"
+    },
+    {
+      "text": "Tieto Tech Consulting",
+      "href": "https://www.tieto.com/en/tech-consulting/"
+    },
+    {
+      "text": "Global (English)",
+      "href": "https://www.tieto.com/en/"
+    },
+    {
+      "text": "DACH (Deutsch)",
+      "href": "https://www.tieto.com/de/"
+    },
+    {
+      "text": "Spain / Iberia (español)",
+      "href": "https://www.tieto.com/es/"
+    },
+    {
+      "text": "Sweden (svenska)",
+      "href": "https://www.tieto.com/se/"
+    },
+    {
+      "text": "Norway (norsk)",
+      "href": "https://www.tieto.com/no/"
+    },
+    {
+      "text": "Denmark (dansk)",
+      "href": "https://www.tieto.com/dk/"
+    },
+    {
+      "text": "Finland (suomi)",
+      "href": "https://www.tieto.com/fi/"
+    },
+    {
+      "text": "United States (English)",
+      "href": "https://www.tieto.com/en-us/"
+    },
+    {
+      "text": "Read more about us",
+      "href": "https://www.tieto.com/en/about-us/"
+    },
+    {
+      "text": "Privacy in AI search",
+      "href": "https://www.tieto.com/en/privacy/"
+    },
+    {
+      "text": "Geldmaat\n                                            \n                ",
+      "href": "https://www.tieto.com/en/cases/financial-services/geldmaat-nationwide-atm-network-for-netherlands/"
+    },
+    {
+      "text": "NG Nordic\n                                            \n               ",
+      "href": "https://www.tieto.com/en/cases/recycling/ng-nordic-consolidates-its-data-landscape-in-databricks/"
+    },
+    {
+      "text": "Major Nordic bank\n                                            \n       ",
+      "href": "https://www.tieto.com/en/cases/financial-services/phased-european-atm-modernization-for-a-major-nordic-bank/"
+    },
+    {
+      "text": "Porsgrunn Municipality\n                                            \n  ",
+      "href": "https://www.tieto.com/en/cases/health/how-digital-workforce-planning-is-changing-everyday-work-in-Porsgrunn-municipality/"
+    },
+    {
+      "text": "Norway’s Central Health Region\n                                       ",
+      "href": "https://www.tieto.com/en/cases/health/norways-central-health-region/"
+    },
+    {
+      "text": "Höör Municapality\n                                            \n       ",
+      "href": "https://www.tieto.com/en/cases/health/hoor-municipality-lifecare-ai-documentation-support/"
+    },
+    {
+      "text": "Read more",
+      "href": "https://www.tieto.com/en/insights/2026/create-measurable-business-value-with-impactful-trusted-and-scalable-ai/"
+    },
+    {
+      "text": "Press release / 11 December 2026\n            Tieto Tech Consulting sel",
+      "href": "https://www.tieto.com/en/newsroom/press-releases/2026/tieto-tech-consulting-selected-as-an-ai-development-partner-for-the-finnish-tax-administration/"
+    },
+    {
+      "text": "Press release / 9 December 2026\n            32 Norwegian municipalitie",
+      "href": "https://www.tieto.com/en/newsroom/press-releases/2026/32-norwegian-municipalities-choose-tieto-caretech-as-their-new-ehr-provider/"
+    },
+    {
+      "text": "News / 7 December 2026\n            Tieto continues preparations for po",
+      "href": "https://www.tieto.com/en/newsroom/news/2026/tieto-continues-preparations-for-post-quantum-cryptography/"
+    },
+    {
+      "text": "Press release / 30 November 2026\n            Vänersborg Municipality i",
+      "href": "https://www.tieto.com/en/newsroom/press-releases/2026/vanersborg-municipality-in-sweden-uses-ai-support-from-tieto-to-strengthen-conversations-between-social-workers-and-indi/"
+    },
+    {
+      "text": "Read the latest news",
+      "href": "https://www.tieto.com/en/newsroom/"
+    },
+    {
+      "text": "Send us a message",
+      "href": "https://www.tieto.com/en/contact-us/#contact-form"
+    },
+    {
+      "text": "AI and data",
+      "href": "https://www.tieto.com/en/what-we-do/ai-and-data/"
+    },
+    {
+      "text": "Software products",
+      "href": "https://www.tieto.com/en/what-we-do/software-products/"
+    },
+    {
+      "text": "Software development",
+      "href": "https://www.tieto.com/en/what-we-do/software-development/"
+    },
+    {
+      "text": "Cloud",
+      "href": "https://www.tieto.com/en/what-we-do/cloud/"
+    },
+    {
+      "text": "Design and consulting",
+      "href": "https://www.tieto.com/en/what-we-do/design-and-consulting/"
+    },
+    {
+      "text": "Automotive",
+      "href": "https://www.tieto.com/en/industries/automotive/"
+    },
+    {
+      "text": "Energy",
+      "href": "https://www.tieto.com/en/industries/energy/"
+    },
+    {
+      "text": "Financial services",
+      "href": "https://www.tieto.com/en/industries/financial-services/"
+    },
+    {
+      "text": "Health and social care",
+      "href": "https://www.tieto.com/en/industries/health/"
+    },
+    {
+      "text": "Manufacturing",
+      "href": "https://www.tieto.com/en/industries/manufacturing/"
+    },
+    {
+      "text": "Paper and fibre",
+      "href": "https://www.tieto.com/en/industries/paper-and-fibre/"
+    },
+    {
+      "text": "Public sector",
+      "href": "https://www.tieto.com/en/industries/public-sector/"
+    },
+    {
+      "text": "Telecom",
+      "href": "https://www.tieto.com/en/industries/telecom/"
+    },
+    {
+      "text": "About us",
+      "href": "https://www.tieto.com/en/about-us/"
+    },
+    {
+      "text": "Sustainability",
+      "href": "https://www.tieto.com/en/sustainability/"
+    },
+    {
+      "text": "Trending",
+      "href": "https://www.tieto.com/en/trending/"
+    },
+    {
+      "text": "Careers",
+      "href": "https://careers.tieto.com/"
+    },
+    {
+      "text": "Investors",
+      "href": "https://www.tieto.com/en/investors/"
+    },
+    {
+      "text": "Events",
+      "href": "https://www.tieto.com/en/events/"
+    },
+    {
+      "text": "News",
+      "href": "https://www.tieto.com/en/newsroom/"
+    },
+    {
+      "text": "Our insights",
+      "href": "https://www.tieto.com/en/insights/"
+    },
+    {
+      "text": "Office locations",
+      "href": "https://www.tieto.com/en/contact-us/locations/"
+    },
+    {
+      "text": "Tieto Banktech",
+      "href": "https://www.tieto.com/en/banktech/"
+    },
+    {
+      "text": "Tieto Caretech",
+      "href": "https://www.tieto.com/en/caretech/"
+    },
+    {
+      "text": "Tieto Indtech",
+      "href": "https://www.tieto.com/en/indtech/"
+    },
+    {
+      "text": "Tieto Tech Consulting",
+      "href": "https://www.tieto.com/en/tech-consulting/"
+    },
+    {
+      "text": "Information for suppliers",
+      "href": "https://www.tieto.com/en/about-us/information-for-suppliers/"
+    },
+    {
+      "text": "Information for customers",
+      "href": "https://www.tieto.com/en/information-for-customers/"
+    },
+    {
+      "text": "Certification and assurance",
+      "href": "https://www.tieto.com/en/about-us/iso-certificates/"
+    },
+    {
+      "text": "Data act addendum",
+      "href": "https://www.tieto.com/siteassets/01-group/privacy-notices/data-act-addendum.pdf"
+    },
+    {
+      "text": "Privacy notice",
+      "href": "https://www.tieto.com/en/privacy/"
+    },
+    {
+      "text": "Legal notice",
+      "href": "https://www.tieto.com/en/privacy/legal-notice/"
+    },
+    {
+      "text": "Cookie notice",
+      "href": "https://www.tieto.com/en/privacy/cookie-notice/"
+    },
+    {
+      "text": "LinkedIn",
+      "href": "https://www.linkedin.com/company/tieto/"
+    },
+    {
+      "text": "Instagram",
+      "href": "https://www.instagram.com/tietoglobal/"
+    },
+    {
+      "text": "YouTube",
+      "href": "https://www.youtube.com/@TietoGlobal"
+    },
+    {
+      "text": "Cookie notice",
+      "href": "https://www.tieto.com/en/privacy/cookie-notice/"
+    },
+    {
+      "text": "Read our Cookie notice",
+      "href": "https://www.tieto.com/en/privacy/cookie-notice/"
+    }
+  ],
+  "animations": [
+    {
+      "animation": "none",
+      "transition": "opacity",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.25s"
+    },
+    {
+      "animation": "none",
+      "transition": "background, opacity, box-shadow",
+      "duration": "0.15s, 0.15s, 0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.25s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.22s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.22s"
+    },
+    {
+      "animation": "none",
+      "transition": "grid-template-rows",
+      "duration": "0.26s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.22s"
+    },
+    {
+      "animation": "none",
+      "transition": "grid-template-rows",
+      "duration": "0.26s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.22s"
+    },
+    {
+      "animation": "none",
+      "transition": "grid-template-rows",
+      "duration": "0.26s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform",
+      "duration": "0.2s, 0.2s"
+    }
+  ],
+  "media": [
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/images/menu.svg",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/images/close.svg",
+      "alt": ""
+    },
+    {
+      "tag": "VIDEO",
+      "src": "https://www.tieto.com/siteassets/00-common/frontpage/timeline-1280.mp4"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/00-common/frontpage/tieto-hero-video-thumbnail_small.jpg?format=webp&width=1440&height=710&quality=80",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/01-group/abb_logo_64.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/01-group/volvo_logo_64.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/01-group/sap_logo_64.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/01-group/polestar_logo_64.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/01-group/orange_logo_64.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/01-group/bose_logo_64.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/01-group/abb_logo_64.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/01-group/volvo_logo_64.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/01-group/sap_logo_64.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/01-group/polestar_logo_64.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/01-group/orange_logo_64.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/siteassets/01-group/bose_logo_64.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/globalassets/image-library/2026/6/Office-building-fragment-7520.JPG?width=800&height=800&quality=80",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/contentassets/071c751008544b0ba4d3f909614a6327/ng-nordic-people-web-1440x1440.jpg?width=800&height=800&quality=80",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/globalassets/image-library/2026/11/Business_woman_working_on_computer_4842.jpg?width=800&height=800&quality=80",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.tieto.com/contentassets/b917a32122c84f0db06b2e3882f97736/f2560923-7eac-4378-85f0-6e834f3ca386.jpeg?width=800&height=800&quality=80",
+      "alt": ""
+    }
+  ],
+  "embeds": [
+    ""
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "name": "nodal",
+  "url": "https://nodal.io/",
+  "status": 200,
+  "title": "Nodal Networks · Decision intelligence for the world’s container terminals",
+  "text": "Skip to content\nWe raised $11.3 million\nRead the announcement\nPlatform\nCapabilities\nCompany\nNews & resources\nSign in\n(opens in a new tab)\nBook a demo\nA-02-05\nBLOCK A · 88% FULL BY WEDNESDAY\nBLOCK A · 88% FULL BY WEDNESDAY\nBLOCK A · 88% FULL BY WEDNESDAY\nBLOCK A · 88% FULL BY WEDNESDAY\nBLOCK A · 88% FULL BY WEDNESDAY\nBLOCK A · 88% FULL BY WEDNESDAY\nRecommended\nOpen Block F from 10:00\nOPEN BLOCK F FROM 10:00\nOPEN BLOCK F FROM 10:00\nOPEN BLOCK F FROM 10:00\nOPEN BLOCK F FROM 10:00\nOPEN BLOCK F FROM 10:00\nDecision intelligence\nDecision intelligence\nDecision intelligence\nDecision intelligence\nDecision intelligence\nDecision intelligence\n\nfor the world’s container terminals.\n\nMove more cargo through the terminal on equipment you already have.\n\nBook a demo\nSee how it works\nBuilt inside terminals,\nBuilt inside terminals,\nBuilt inside terminals,\nBuilt inside terminals,\nBuilt inside terminals,\nBuilt inside terminals,\n\nalongside the people who keep cargo moving.\nMeet Malcom.\n\nDecision intelligence inside your terminal, built to help your team weigh trade‑offs before the shift begins.\n\n01 Ask\nAsk about any part of the terminal.\n02 Monitor\n03 Forecast\n04 Decide\n\nNodal Networks\n\nTerminal Spaces\n\nYard\nVessel\nGate\nRail\n\nTools\n\nChat\nTasks\nCards\nMemory\n\nConversations\n\nNo saved conversations in the demo\nYO\n\nYard operator\n\nWednesday’s peak\n\nhow will the yard look on wednesday compared with today\n\nReasoned in 3 steps\nQuery berth schedule · Wednesday\nForecast block fill · next 48 hours\nQuery export bookings · MSC Gülsün\n\nWednesday is much heavier.\nMSC Gülsün starts loading at Berth 1 on Wednesday at 17:00 and Maersk Sebarok follows at Berth 4 at 21:00: 7,300 moves between them. Gülsün’s exports gate into Block A all day Wednesday.\n\nBlock\tUse\tNow\tWed 17:00\nA\tExports, Berth 1\t55%\t88%\nD\tReefers\t50%\t81%\nF\tExports, staging\t60%\t66%\nB\tExports, Berth 2\t58%\t63%\n\nBlock A is the one to watch. Past 85% the RTGs start digging, and every container moved to reach another is a rehandle. What I can’t see is whether the line rolls any of Gülsün’s bookings.\n\nReferences\nBerth schedule\nYard inventory\nExport bookings\nEvery shift, your team weighs trade‑offs from berth to gate.\n\nMalcom lays out the options, what each would change, and the one it recommends. Your team makes the call, and Malcom learns from every one.\n\nSee all use cases\n\nVessel\n\nYard\n\nRail\n\nGate\n\nGülsün now arrives at 11:00, not 06:00. What changes?\nGülsün now arrives at 11:00, not 06:00. What changes?\nGülsün now arrives at 11:00, not 06:00. What changes?\nGülsün now arrives at 11:00, not 06:00. What changes?\nGülsün now arrives at 11:00, not 06:00. What changes?\nGülsün now arrives at 11:00, not 06:00. What changes?\nVessel, gate and rail all want RTG-18. Who gets it first?\nVessel, gate and rail all want RTG-18. Who gets it first?\nVessel, gate and rail all want RTG-18. Who gets it first?\nVessel, gate and rail all want RTG-18. Who gets it first?\nVessel, gate and rail all want RTG-18. Who gets it first?\nVessel, gate and rail all want RTG-18. Who gets it first?\nShould we take the train that arrives after the cutoff?\nShould we take the train that arrives after the cutoff?\nShould we take the train that arrives after the cutoff?\nShould we take the train that arrives after the cutoff?\nShould we take the train that arrives after the cutoff?\nShould we take the train that arrives after the cutoff?\nWhen should the gates open for Gülsün’s exports?\nWhen should the gates open for Gülsün’s exports?\nWhen should the gates open for Gülsün’s exports?\nWhen should the gates open for Gülsün’s exports?\nWhen should the gates open for Gülsün’s exports?\nWhen should the gates open for Gülsün’s exports?\n\nOptions\n\nOutcome\n\nService QC-4 in the gap and resequence the cranes\nQC-4 out 06:00 to 10:00\nRecommended\nNo clash with the next vessel\nThe slip opens the window QC-4's maintenance needed\nHold every plan\nBerth empty for five hours\nNext vessel starts 2 h late\nBring the next vessel forward\n120 of its exports not yet in\nBerth busy, 120 exports roll\n\nOptions\n\nOutcome\n\nRail until 16:35, then the vessel\nGate waits for RTG-9 at 15:20\nRecommended\nTrain and Gülsün both on plan\nThe rail cut is the hardest deadline, and Block B frees RTG-9 at 15:20\nVessel first\n25 containers miss the train\nGülsün 15 min early\nGate first\nGülsün 35 min late\nTurn times under 45 min\n\nOptions\n\nOutcome\n\nAccept them, charge the late fee\n$100 a container\nRecommended\nFees cover the digging\nOut-of-sequence moves priced before the train arrives\nRoll them to the next sailing\nNo fee\n60 slots held a week longer\nTurn the train away\nFees lost\nThe railroad waits a day\n\nOptions\n\nOutcome\n\nOpen at 06:00 Wednesday\nOne early lane\nRecommended\nBlock A peaks at 86%\nSpreads the exports so Block A stays under 90%\nOpen at 14:00 Tuesday\nA day of early receiving\nBlock A at 95% by Wednesday\nOpen at 10:00 Wednesday\nNo change\nTrucks queue 70 min\n\nMalcom is reading the berth schedule and crane maintenance…\n\nMalcom reads from your systems as they are.\n\nIt works from your terminal operating system and the other systems you run, and puts what it finds in front of the operator.\n\nSee how Malcom works\nAnalytics and data\nDocuments and other\nMaintenance and equipment\nTerminal operating systems\nMalcom\nStage the next exports beside the berth\nStage the next exports beside the berth\nStage the next exports beside the berth\nStage the next exports beside the berth\nStage the next exports beside the berth\nStage the next exports beside the berth\nStage the next exports beside the berth\nBerth 2 at 29 moves an hour\nBerth 2 at 29 moves an hour\nBerth 2 at 29 moves an hour\nBerth 2 at 29 moves an hour\nBerth 2 at 29 moves an hour\nBerth 2 at 29 moves an hour\nBerth 2 at 29 moves an hour\nSix yard cranes tonight, two in Block A\nSix yard cranes tonight, two in Block A\nSix yard cranes tonight, two in Block A\nSix yard cranes tonight, two in Block A\nSix yard cranes tonight, two in Block A\nSix yard cranes tonight, two in Block A\nSix yard cranes tonight, two in Block A\nTruck turns stay at 38 min\nTruck turns stay at 38 min\nTruck turns stay at 38 min\nTruck turns stay at 38 min\nTruck turns stay at 38 min\nTruck turns stay at 38 min\nTruck turns stay at 38 min\nTake the late train at $100 a container\nTake the late train at $100 a container\nTake the late train at $100 a container\nTake the late train at $100 a container\nTake the late train at $100 a container\nTake the late train at $100 a container\nTake the late train at $100 a container\nThe fees cover the digging\nThe fees cover the digging\nThe fees cover the digging\nThe fees cover the digging\nThe fees cover the digging\nThe fees cover the digging\nThe fees cover the digging\nOpen the gates at 06:00 Wednesday\nOpen the gates at 06:00 Wednesday\nOpen the gates at 06:00 Wednesday\nOpen the gates at 06:00 Wednesday\nOpen the gates at 06:00 Wednesday\nOpen the gates at 06:00 Wednesday\nOpen the gates at 06:00 Wednesday\nBlock A peaks at 86%\nBlock A peaks at 86%\nBlock A peaks at 86%\nBlock A peaks at 86%\nBlock A peaks at 86%\nBlock A peaks at 86%\nBlock A peaks at 86%\nFour stacks of data layers around Malcom, each in turn sending its data along a curve into a point on Malcom’s globe, which lights up as Malcom proposes a decision from it, such as opening the gates at 06:00 Wednesday so Block A peaks at 86%.\nOne place to ask, track, and forecast.\nSee all capabilities\n\nhow will the yard look on wednesday compared with today\n\nWednesday is much heavier.\n\nA\nExports, Berth 1\n55%\n88%\n\nD\nReefers\n50%\n81%\n\nF\nExports, staging\n60%\n66%\n\nBlock A, Wed 17:00\n\n88%\n\nWatching · you get an email at 90%\n\nYard, next 72 hours\n+72\n\nBlock A · 88% full by Wednesday\n\nChat\nTalk to your operation.\nTelemetry\nDefine a metric and track it.\nYard view\nForecast yard capacity.\n(opens in a new tab)\nSetting the industry standard for terminal metrics.\nChair of the TIC 4.0 KPI Task Force.\nTIC 4.0 members\nModern shipping was built to move the container.\n\nTrade moves in containers, through terminals, and across the network between them. That infrastructure is built, and the next layer is the intelligence to coordinate it.\n\nMeet the company\n\n01\n\nThe container\n\nOne standard container made global trade possible. Each box has a place to be and a time to be there.\n\n02\n\nThe terminal\n\nMost of the friction in shipping isn’t at sea. It’s at the berth, in the yard, and at the gate, where cargo changes hands between ship, rail, and road.\n\n03\n\nThe network\n\nMalcom starts inside one terminal, then connects it to the carriers and terminals that depend on it.\n\nSeventy years of the container,\nin two minutes.\n\nThe story behind the shipping container: the problem it solved, the limits it still meets, and where Nodal comes in.\n\nWatch the film\nBring a question from your yard.\n\nWe’ll show you what Malcom recommends, on a terminal like yours.\n\nBook a demo\n\nDecision intelligence\nfor the world’s container terminals.\n\nPlatform\nOverview\nChat\nTelemetry\nYard view\nIntegrations\nSecurity\nCompany\nAbout\nNews & resources\nCareers\nWe’re hiring\nInvestors\nGet in touch\nBook a demo\nSign in\ninfo@nodal.io\nLinkedIn\n\n© 2026 Nodal Networks, Inc. · Privacy",
+  "headings": [
+    {
+      "text": ".nd-lead-cool > .nd-lead-word { transition: color calc(2 * var(--nd-motion-cool)) ease-out; }\n        .nd-lead-cool > .nd-light-glow { opacity: 0; transition: opacity calc(2.6 * var(--nd-motion-cool)) ease-out; }\n        .nd-lead-cool > .nd-light-glow .nd-light-bloom > * { color: oklch(var(--nd-beam-glow)); }\n        .nd-lead-cool[data-hot] > .nd-lead-word { color: oklch(var(--nd-beam-hot)); transition: none; }\n        .nd-lead-cool[data-hot] > .nd-light-glow { opacity: 0.8; transition: none; }\n      Decision intelligenceDecision intelligenceDecision intelligenceDecision intelligenceDecision intelligenceDecision intelligence for the world’s container terminals.",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "57px",
+      "weight": "500",
+      "color": "oklch(0.975 0.0053 106.5)"
+    },
+    {
+      "text": "Built inside terminals,Built inside terminals,Built inside terminals,Built inside terminals,Built inside terminals,Built inside terminals,alongside the people who keep cargo moving.",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "43px",
+      "weight": "500",
+      "color": "oklch(0.975 0.0053 106.5)"
+    },
+    {
+      "text": "Meet Malcom.",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "57px",
+      "weight": "500",
+      "color": "oklch(0.975 0.0053 106.5)"
+    },
+    {
+      "text": "Every shift, your team weighs trade‑offs from berth to gate.",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "43px",
+      "weight": "300",
+      "color": "oklch(0.99 0.003 106.5)"
+    },
+    {
+      "text": "Malcom reads from your systems as they are.",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "43px",
+      "weight": "300",
+      "color": "oklch(0.975 0.0053 106.5)"
+    },
+    {
+      "text": "One place to ask, track, and forecast.",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "43px",
+      "weight": "300",
+      "color": "oklch(0.975 0.0053 106.5)"
+    },
+    {
+      "text": "(opens in a new tab)Setting the industry standard for terminal metrics.Chair of the TIC 4.0 KPI Task Force.",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "43px",
+      "weight": "300",
+      "color": "oklch(0.975 0.0053 106.5)"
+    },
+    {
+      "text": "Modern shipping was built to move the container.",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "43px",
+      "weight": "300",
+      "color": "oklch(0.975 0.0053 106.5)"
+    },
+    {
+      "text": "Seventy years of the container, in two minutes.",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "24px",
+      "weight": "500",
+      "color": "oklch(0.975 0.0053 106.5)"
+    },
+    {
+      "text": "Bring a question from your yard.",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "43px",
+      "weight": "300",
+      "color": "oklch(0.99 0.003 106.5)"
+    },
+    {
+      "text": "Platform",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "14px",
+      "weight": "300",
+      "color": "oklch(0.8 0.0055 106.5)"
+    },
+    {
+      "text": "Company",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "14px",
+      "weight": "300",
+      "color": "oklch(0.8 0.0055 106.5)"
+    },
+    {
+      "text": "Get in touch",
+      "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+      "size": "14px",
+      "weight": "300",
+      "color": "oklch(0.8 0.0055 106.5)"
+    }
+  ],
+  "body": {
+    "font": "\"Timeless Grotesk\", \"Helvetica Neue\", Arial, sans-serif",
+    "background": "oklch(0.143 0.01 124.6)"
+  },
+  "links": [
+    {
+      "text": "Skip to content",
+      "href": "https://nodal.io/#content"
+    },
+    {
+      "text": "We raised $11.3 millionRead the announcement",
+      "href": "https://nodal.io/news/nodal-networks-raises-11m"
+    },
+    {
+      "text": "Platform",
+      "href": "https://nodal.io/platform"
+    },
+    {
+      "text": "Capabilities",
+      "href": "https://nodal.io/capabilities"
+    },
+    {
+      "text": "Company",
+      "href": "https://nodal.io/company"
+    },
+    {
+      "text": "News & resources",
+      "href": "https://nodal.io/resources"
+    },
+    {
+      "text": "Sign in (opens in a new tab)",
+      "href": "https://app.nodal.io/"
+    },
+    {
+      "text": "Book a demo",
+      "href": "https://nodal.io/demo"
+    },
+    {
+      "text": "Book a demo",
+      "href": "https://nodal.io/demo"
+    },
+    {
+      "text": "See all use cases",
+      "href": "https://nodal.io/resources/use-cases"
+    },
+    {
+      "text": "See all use cases",
+      "href": "https://nodal.io/resources/use-cases"
+    },
+    {
+      "text": "See how Malcom works",
+      "href": "https://nodal.io/platform"
+    },
+    {
+      "text": "See how Malcom works",
+      "href": "https://nodal.io/platform"
+    },
+    {
+      "text": "See all capabilities",
+      "href": "https://nodal.io/capabilities"
+    },
+    {
+      "text": "ChatTalk to your operation.",
+      "href": "https://nodal.io/capabilities#chat"
+    },
+    {
+      "text": "TelemetryDefine a metric and track it.",
+      "href": "https://nodal.io/capabilities#dashboards"
+    },
+    {
+      "text": "Yard viewForecast yard capacity.",
+      "href": "https://nodal.io/capabilities#yard"
+    },
+    {
+      "text": "(opens in a new tab)",
+      "href": "https://tic40.org/"
+    },
+    {
+      "text": "Meet the company",
+      "href": "https://nodal.io/company"
+    },
+    {
+      "text": "Book a demo",
+      "href": "https://nodal.io/demo"
+    },
+    {
+      "text": "Overview",
+      "href": "https://nodal.io/platform"
+    },
+    {
+      "text": "Chat",
+      "href": "https://nodal.io/capabilities#chat"
+    },
+    {
+      "text": "Telemetry",
+      "href": "https://nodal.io/capabilities#dashboards"
+    },
+    {
+      "text": "Yard view",
+      "href": "https://nodal.io/capabilities#yard"
+    },
+    {
+      "text": "Integrations",
+      "href": "https://nodal.io/platform#integrations"
+    },
+    {
+      "text": "Security",
+      "href": "https://nodal.io/platform#security"
+    },
+    {
+      "text": "About",
+      "href": "https://nodal.io/company"
+    },
+    {
+      "text": "News & resources",
+      "href": "https://nodal.io/resources"
+    },
+    {
+      "text": "CareersWe’re hiring",
+      "href": "https://nodal.io/careers"
+    },
+    {
+      "text": "Investors",
+      "href": "https://nodal.io/company#investors"
+    },
+    {
+      "text": "Book a demo",
+      "href": "https://nodal.io/demo"
+    },
+    {
+      "text": "Sign in",
+      "href": "https://app.nodal.io/"
+    },
+    {
+      "text": "info@nodal.io",
+      "href": "mailto:info@nodal.io"
+    },
+    {
+      "text": "LinkedIn",
+      "href": "https://www.linkedin.com/company/nodalnetworks/"
+    },
+    {
+      "text": "Privacy",
+      "href": "https://nodal.io/privacy"
+    }
+  ],
+  "animations": [
+    {
+      "animation": "none",
+      "transition": "transform",
+      "duration": "0.16s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, text-decoration-color, fill, stroke",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "border-color, color",
+      "duration": "0.16s, 0.16s"
+    },
+    {
+      "animation": "web-fade-up",
+      "transition": "all",
+      "duration": "0s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity",
+      "duration": "2.4s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, opacity, filter",
+      "duration": "2.4s, 2.4s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "fill, stroke, stroke-width",
+      "duration": "2.2s, 2.2s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "fill, stroke, stroke-width",
+      "duration": "2.2s, 2.2s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "fill, stroke, stroke-width",
+      "duration": "2.2s, 2.2s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "stroke, stroke-opacity, fill",
+      "duration": "2.2s, 2.2s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "stroke, stroke-opacity, fill",
+      "duration": "2.2s, 2.2s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "stroke, stroke-opacity, fill",
+      "duration": "2.2s, 2.2s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, opacity, filter",
+      "duration": "2.4s, 2.4s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "fill, stroke, stroke-width",
+      "duration": "2.2s, 2.2s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "fill, stroke, stroke-width",
+      "duration": "2.2s, 2.2s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "fill, stroke, stroke-width",
+      "duration": "2.2s, 2.2s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "stroke, stroke-opacity, fill",
+      "duration": "2.2s, 2.2s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "stroke, stroke-opacity, fill",
+      "duration": "2.2s, 2.2s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "stroke, stroke-opacity, fill",
+      "duration": "2.2s, 2.2s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, opacity, filter",
+      "duration": "2.4s, 2.4s, 2.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "fill, stroke, stroke-width",
+      "duration": "2.2s, 2.2s, 2.2s"
+    }
+  ],
+  "media": [
+    {
+      "tag": "IMG",
+      "src": "data:image/svg+xml,%3c?xml%20version=%271.0%27%20encoding=%27UTF-8%27?%3e%3csvg%20id=%27Layer_2%27%20data-name=%27Layer%202%27%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%20279.03%20279.2%27%3e%3cdefs%3e%3cstyle%3e%20.cls-1%20{%20fill:%20none;%20}%20.cls-1,%20.cls-2%20{%20stroke:%20%23231f20;%20stroke-linecap:%20round;%20stroke-linejoin:%20round;%20stroke-width:%2020px;%20}%20.cls-2%20{%20fill:%20%23000;%20}%20%3c/style%3e%3c/defs%3e%3cg%20id=%27Layer_18_copy%27%20data-name=%27Layer%2018%20copy%27%3e%3cline%20class=%27cls-2%27%20x1=%2710%27%20y1=%27249.88%27%20x2=%2774.76%27%20y2=%27269.2%27/%3e%3c/g%3e%3cg%20id=%27Layer_22%27%20data-name=%27Layer%2022%27%3e%3cpath%20class=%27cls-1%27%20d=%27M74.76,269.2C116.06,116.03,185.25,21.93,225.89,29.17c31.93,5.69,41.13,52.31,43.13,120.65v119.38s-64.76-19.72-64.76-19.72v-125.29c-1.51-53.33-7.79-109.42-47.67-114.02C110.62,4.87,45.2,124.79,10,249.88V10.17s64.76,19.72,64.76,19.72v239.31Z%27/%3e%3c/g%3e%3c/svg%3e",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/nodal-text-B2RvAyJk.svg",
+      "alt": ""
+    },
+    {
+      "tag": "VIDEO",
+      "src": "https://nodal.io/videos/film-loop.mp4"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-base-dark-Csk6Oe4o.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-lit-py-0-DX4ewtoB.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-lit-py-1-Dnsi9_WZ.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-lit-py-2-DTsRyWJ2.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-lit-px-0-UdDgZY3U.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-lit-px-1-BnMqjR4C.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-lit-px-2-CjLCuBsN.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-lit-ny-0-DHpC4fom.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-lit-ny-1-BthdWMJK.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-lit-ny-2-CoXg0WFO.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-lit-nx-0-BTd67ZN_.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-lit-nx-1-B-_f_tMT.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/home-caps-lit-nx-2-B-tnqhLe.webp",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/nodal-horizontal-porcelain-T3pHqH1H.svg",
+      "alt": "Nodal"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/tic40-logo-D5-lTfNg.png",
+      "alt": "TIC 4.0"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/consortium-apm-CNDcN33c.png",
+      "alt": "APM Terminals"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://nodal.io/assets/consortium-dpworld-W-QVPQqE.png",
+      "alt": "DP World"
+    }
+  ],
+  "embeds": []
+}

@@ -1,0 +1,682 @@
+{
+  "name": "bg-gradient",
+  "url": "https://21st.dev/@reuno-ui/components/bg-gredient",
+  "status": 200,
+  "title": "BG GREDIENT | Community Components | 21st",
+  "text": "Library\nProduct\nPricing\nSearch\n⌘K\nLog in\nGet 21st free\nLibrary\nHeroes\nBG GREDIENT\n\nreuno-ui\n\nBG GREDIENT\n\nHeroes\n•\n266\n\nCopy prompt\nPreview\nAbout\n\nBG GREDIENT FOR HEROS OR COMPONENTS\n\nBuilt with React and Tailwind. Copy the prompt and paste it into Claude Code, Cursor or Lovable: your agent adds BG GREDIENT to your project and fits it to your theme.\n\nCode\n\nHow BG GREDIENT is used: the demo's code. The component's own source comes with a free account.\n\nUsage.tsx\n\nimport { Component } from \"@/components/ui/bg-gredient\";\n\nexport default function DemoOne() {\n  return <Component />;\n}\n\nAuthor\n@reuno-ui\nCategory\nHeroes\nPublished\n6/28/2025\nMore by reuno-ui\nView all\nHero\n3.4K\nBackground Paper Shaders\n2.4K\nCanvas Crowd\n1.7K\nText Scroll animation\n1.6K\nSvg follow scroll\n1.6K\nSlide Button\n1K\nShader Svg\n872\nCard Carousel\n720\nMore in Heroes\nView all\nAgency Hero Section\n1.2K\nResponsive Hero Banner\n2.3K\nSaaS Template\n2.8K\nRevOps Pipeline Hero\n47\nAutomation Hub Hero\n61\nHero\n1.4K\nFacts Hero\n17\nOrbit Hero\n806\nExplore more\n\nPart of reuno-ui — browse the full library on 21st.dev.\n\nGradient components1188\nBackground components365\nHero Section components748\nHero Background components380\nLight components79",
+  "headings": [
+    {
+      "text": "BG GREDIENT",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "32px",
+      "weight": "600",
+      "color": "oklch(0.17 0.005 286)"
+    },
+    {
+      "text": "Code",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "16px",
+      "weight": "500",
+      "color": "oklch(0.17 0.005 286)"
+    },
+    {
+      "text": "More by reuno-ui",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "20px",
+      "weight": "500",
+      "color": "oklch(0.17 0.005 286)"
+    },
+    {
+      "text": "More in Heroes",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "20px",
+      "weight": "500",
+      "color": "oklch(0.17 0.005 286)"
+    },
+    {
+      "text": "Explore more",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "18px",
+      "weight": "600",
+      "color": "oklch(0.17 0.005 286)"
+    }
+  ],
+  "body": {
+    "font": "\"General Sans\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif, \"General Sans\", Arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "background": "oklch(0.985 0.001 286)"
+  },
+  "links": [
+    {
+      "text": "Pricing",
+      "href": "https://21st.dev/pricing"
+    },
+    {
+      "text": "Library",
+      "href": "https://21st.dev/community/components"
+    },
+    {
+      "text": "Heroes",
+      "href": "https://21st.dev/community/components/s/hero"
+    },
+    {
+      "text": "reuno-ui",
+      "href": "https://21st.dev/@reuno-ui"
+    },
+    {
+      "text": "Preview",
+      "href": "https://cdn.21st.dev/muhammadnadeemmn9485134/bg-gredient/default/bundle.1751115590945.html"
+    },
+    {
+      "text": "View all",
+      "href": "https://21st.dev/@reuno-ui"
+    },
+    {
+      "text": "View all",
+      "href": "https://21st.dev/community/components/s/hero"
+    },
+    {
+      "text": "reuno-ui",
+      "href": "https://21st.dev/@reuno-ui/library/reuno-ui"
+    },
+    {
+      "text": "Gradient components1188",
+      "href": "https://21st.dev/community/components/s/gradient"
+    },
+    {
+      "text": "Background components365",
+      "href": "https://21st.dev/community/components/s/background"
+    },
+    {
+      "text": "Hero Section components748",
+      "href": "https://21st.dev/community/components/s/hero-section"
+    },
+    {
+      "text": "Hero Background components380",
+      "href": "https://21st.dev/community/components/s/hero-background"
+    },
+    {
+      "text": "Light components79",
+      "href": "https://21st.dev/community/components/s/light"
+    },
+    {
+      "text": "Backed by YC",
+      "href": "https://www.ycombinator.com/companies/21st"
+    },
+    {
+      "text": "Library",
+      "href": "https://21st.dev/community/components"
+    },
+    {
+      "text": "21st AI",
+      "href": "https://21st.dev/ai"
+    },
+    {
+      "text": "Design Bug Bot",
+      "href": "https://21st.dev/design-bug-bot"
+    },
+    {
+      "text": "CLI & MCP",
+      "href": "https://21st.dev/mcp"
+    },
+    {
+      "text": "Pricing",
+      "href": "https://21st.dev/pricing"
+    },
+    {
+      "text": "Components",
+      "href": "https://21st.dev/community/components"
+    },
+    {
+      "text": "Templates",
+      "href": "https://21st.dev/community/templates"
+    },
+    {
+      "text": "Themes",
+      "href": "https://21st.dev/community/themes"
+    },
+    {
+      "text": "Apps",
+      "href": "https://21st.dev/community/apps"
+    },
+    {
+      "text": "Icons",
+      "href": "https://21st.dev/community/icons"
+    },
+    {
+      "text": "What's new",
+      "href": "https://21st.dev/changelog"
+    },
+    {
+      "text": "Publish",
+      "href": "https://21st.dev/publish"
+    },
+    {
+      "text": "Contact",
+      "href": "mailto:support@21st.dev"
+    },
+    {
+      "text": "Privacy",
+      "href": "https://21st.dev/privacy"
+    },
+    {
+      "text": "Terms",
+      "href": "https://21st.dev/terms"
+    },
+    {
+      "text": "X (Twitter)",
+      "href": "https://x.com/21st_dev"
+    },
+    {
+      "text": "GitHub",
+      "href": "https://github.com/21st-dev"
+    },
+    {
+      "text": "Libraries",
+      "href": "https://21st.dev/community/libraries"
+    },
+    {
+      "text": "Aceternity UI",
+      "href": "https://21st.dev/@manuarora700/library/aceternity-ui"
+    },
+    {
+      "text": "Magic UI",
+      "href": "https://21st.dev/@dillionverma/library/magic-ui"
+    },
+    {
+      "text": "shadcn/ui",
+      "href": "https://21st.dev/@shadcn/library/shadcn-ui"
+    },
+    {
+      "text": "Origin UI",
+      "href": "https://21st.dev/@originui/library/origin-ui"
+    },
+    {
+      "text": "Geist",
+      "href": "https://21st.dev/@shugar/library/geist"
+    },
+    {
+      "text": "Kokonut UI",
+      "href": "https://21st.dev/@kokonutd/library/kokonut-ui"
+    },
+    {
+      "text": "8bitcn",
+      "href": "https://21st.dev/@theorcdev/library/8bitcn"
+    },
+    {
+      "text": "Kibo UI",
+      "href": "https://21st.dev/@haydenbleasel/library/kibo-ui"
+    },
+    {
+      "text": "ReUI",
+      "href": "https://21st.dev/@sean0205/library/reui"
+    },
+    {
+      "text": "HextaUI",
+      "href": "https://21st.dev/@preetsuthar17/library/hextaui"
+    },
+    {
+      "text": "Components by category",
+      "href": "https://21st.dev/community/components"
+    },
+    {
+      "text": "Accordions",
+      "href": "https://21st.dev/community/components/s/accordion"
+    },
+    {
+      "text": "AI Chats",
+      "href": "https://21st.dev/community/components/s/ai-chat"
+    },
+    {
+      "text": "Alerts",
+      "href": "https://21st.dev/community/components/s/alert"
+    },
+    {
+      "text": "Animated Heroes",
+      "href": "https://21st.dev/community/components/s/animated-hero"
+    },
+    {
+      "text": "Announcements",
+      "href": "https://21st.dev/community/components/s/announcement"
+    },
+    {
+      "text": "Avatars",
+      "href": "https://21st.dev/community/components/s/avatar"
+    },
+    {
+      "text": "Backgrounds",
+      "href": "https://21st.dev/community/components/s/background"
+    },
+    {
+      "text": "Badges",
+      "href": "https://21st.dev/community/components/s/badge"
+    },
+    {
+      "text": "Borders",
+      "href": "https://21st.dev/community/components/s/border"
+    },
+    {
+      "text": "Buttons",
+      "href": "https://21st.dev/community/components/s/button"
+    },
+    {
+      "text": "Calendars",
+      "href": "https://21st.dev/community/components/s/calendar"
+    },
+    {
+      "text": "Calls to Action",
+      "href": "https://21st.dev/community/components/s/cta"
+    },
+    {
+      "text": "Cards",
+      "href": "https://21st.dev/community/components/s/card"
+    },
+    {
+      "text": "Carousels",
+      "href": "https://21st.dev/community/components/s/carousel"
+    },
+    {
+      "text": "Charts & Data Viz",
+      "href": "https://21st.dev/community/components/s/data-visualization"
+    },
+    {
+      "text": "Checkboxes",
+      "href": "https://21st.dev/community/components/s/checkbox"
+    },
+    {
+      "text": "Clients",
+      "href": "https://21st.dev/community/components/s/clients"
+    },
+    {
+      "text": "Comparisons",
+      "href": "https://21st.dev/community/components/s/comparison"
+    },
+    {
+      "text": "Cursors",
+      "href": "https://21st.dev/community/components/s/cursor"
+    },
+    {
+      "text": "Dashboards",
+      "href": "https://21st.dev/community/components/s/dashboard"
+    },
+    {
+      "text": "Date Pickers",
+      "href": "https://21st.dev/community/components/s/date-picker"
+    },
+    {
+      "text": "Dialogs / Modals",
+      "href": "https://21st.dev/community/components/s/modal"
+    },
+    {
+      "text": "Docks",
+      "href": "https://21st.dev/community/components/s/dock"
+    },
+    {
+      "text": "Dropdowns",
+      "href": "https://21st.dev/community/components/s/dropdown"
+    },
+    {
+      "text": "Empty States",
+      "href": "https://21st.dev/community/components/s/empty-state"
+    },
+    {
+      "text": "FAQs",
+      "href": "https://21st.dev/community/components/s/faq"
+    },
+    {
+      "text": "Features",
+      "href": "https://21st.dev/community/components/s/features"
+    },
+    {
+      "text": "File Trees",
+      "href": "https://21st.dev/community/components/s/file-tree"
+    },
+    {
+      "text": "File Uploads",
+      "href": "https://21st.dev/community/components/s/upload-download"
+    },
+    {
+      "text": "Footers",
+      "href": "https://21st.dev/community/components/s/footer"
+    },
+    {
+      "text": "Forms",
+      "href": "https://21st.dev/community/components/s/form"
+    },
+    {
+      "text": "Galleries",
+      "href": "https://21st.dev/community/components/s/gallery"
+    },
+    {
+      "text": "Globes",
+      "href": "https://21st.dev/community/components/s/globe"
+    },
+    {
+      "text": "Gradients",
+      "href": "https://21st.dev/community/components/s/gradient"
+    },
+    {
+      "text": "Grids & Bento",
+      "href": "https://21st.dev/community/components/s/grid"
+    },
+    {
+      "text": "Heroes",
+      "href": "https://21st.dev/community/components/s/hero"
+    },
+    {
+      "text": "Hooks",
+      "href": "https://21st.dev/community/components/s/hook"
+    },
+    {
+      "text": "Icons",
+      "href": "https://21st.dev/community/components/s/icon"
+    },
+    {
+      "text": "Images",
+      "href": "https://21st.dev/community/components/s/image"
+    },
+    {
+      "text": "Inputs",
+      "href": "https://21st.dev/community/components/s/input"
+    },
+    {
+      "text": "Isometric",
+      "href": "https://21st.dev/community/components/s/isometric"
+    },
+    {
+      "text": "Links",
+      "href": "https://21st.dev/community/components/s/link"
+    },
+    {
+      "text": "Lists",
+      "href": "https://21st.dev/community/components/s/list"
+    },
+    {
+      "text": "Maps",
+      "href": "https://21st.dev/community/components/s/map"
+    },
+    {
+      "text": "Marquees",
+      "href": "https://21st.dev/community/components/s/marquee"
+    },
+    {
+      "text": "Menus",
+      "href": "https://21st.dev/community/components/s/menu"
+    },
+    {
+      "text": "Navigation Menus",
+      "href": "https://21st.dev/community/components/s/navigation-menu"
+    },
+    {
+      "text": "Notifications",
+      "href": "https://21st.dev/community/components/s/notification"
+    },
+    {
+      "text": "Numbers",
+      "href": "https://21st.dev/community/components/s/number"
+    },
+    {
+      "text": "Onboarding",
+      "href": "https://21st.dev/community/components/s/onboarding"
+    },
+    {
+      "text": "Paginations",
+      "href": "https://21st.dev/community/components/s/pagination"
+    },
+    {
+      "text": "Popovers",
+      "href": "https://21st.dev/community/components/s/popover"
+    },
+    {
+      "text": "Pricing Sections",
+      "href": "https://21st.dev/community/components/s/pricing-section"
+    },
+    {
+      "text": "Profiles",
+      "href": "https://21st.dev/community/components/s/profile"
+    },
+    {
+      "text": "Progress",
+      "href": "https://21st.dev/community/components/s/progress"
+    },
+    {
+      "text": "Radio Groups",
+      "href": "https://21st.dev/community/components/s/radio-group"
+    },
+    {
+      "text": "Scroll Areas",
+      "href": "https://21st.dev/community/components/s/scroll-area"
+    }
+  ],
+  "animations": [
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "background-color, color, box-shadow, filter, scale",
+      "duration": "0.18s, 0.18s, 0.18s, 0.18s, 0.12s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform, -webkit-backdrop-filter, backdrop-filter",
+      "duration": "0.2s, 0.2s, 0s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity",
+      "duration": "0.5s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity",
+      "duration": "0.5s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    }
+  ],
+  "media": [
+    {
+      "tag": "IMG",
+      "src": "https://www.google.com/s2/favicons?domain=skiper-ui.com&sz=128",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=1080,quality=75,format=webp/https://cdn.21st.dev/reuno-ui/bg-gredient/default/preview.1785191267751-3926c336-9daf-4003-99ed-308108c0d81f.png",
+      "alt": "BG GREDIENT  preview"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/muhammadnadeemmn9485134/hero/default/preview.1774361928502.png",
+      "alt": "Hero"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.google.com/s2/favicons?domain=skiper-ui.com&sz=128",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/reuno-ui/background-paper-shaders/default/preview.1785304097969-b0bbd7f1-b225-43bc-ba0c-57fdc6ab3b6e.png",
+      "alt": "Background Paper Shaders"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.google.com/s2/favicons?domain=skiper-ui.com&sz=128",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/reuno-ui/skiper39/default/preview.1789979673763-27bd0c6e-bfba-4a5e-af7d-de24cfd12bf3.png",
+      "alt": "Canvas Crowd"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.google.com/s2/favicons?domain=skiper-ui.com&sz=128",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/larsen66/text-scroll-animation/default/preview.1757690897848.png",
+      "alt": "Text Scroll animation "
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.google.com/s2/favicons?domain=skiper-ui.com&sz=128",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/larsen66/svg-follow-scroll/default/preview.1757692770066.png",
+      "alt": "Svg follow scroll"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.google.com/s2/favicons?domain=skiper-ui.com&sz=128",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/reuno-ui/slide-button/default/preview.1789599112992-da40b0dd-a5e3-425b-bcc1-5db4e46736c7.png",
+      "alt": "Slide Button"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.google.com/s2/favicons?domain=skiper-ui.com&sz=128",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/muhammadnadeemmn9485134/shader-svg/default/preview.1756045117930.png",
+      "alt": "Shader Svg"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.google.com/s2/favicons?domain=skiper-ui.com&sz=128",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/larsen66/card-carousel/default/preview.1750556453169.png",
+      "alt": "Card Carousel"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://www.google.com/s2/favicons?domain=skiper-ui.com&sz=128",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/shadcnspace/hero-01/default/preview.1789958881539-9b681f78-fb50-45c3-a98b-0f5ad3be697d.png",
+      "alt": "Agency Hero Section"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/render/image/public/users/user_38qAOtph5HovpSn2yjNYXjbTOm2/avatar.png?width=40&height=40&resize=cover&quality=75",
+      "alt": ""
+    }
+  ],
+  "embeds": [
+    "https://cdn.21st.dev/muhammadnadeemmn9485134/bg-gredient/default/bundle.1751115590945.html"
+  ]
+}

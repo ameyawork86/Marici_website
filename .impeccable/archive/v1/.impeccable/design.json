@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T10:38:20.772338+00:00",
+  "title": "Design System: Marici",
+  "extensions": {
+    "colorMeta": {
+      "brand": {
+        "role": "primary",
+        "displayName": "Brand",
+        "canonical": "#ff5433",
+        "tonalRamp": [
+          "oklch(15% 0.0304 32.95)",
+          "oklch(27% 0.1032 32.95)",
+          "oklch(39% 0.1761 32.95)",
+          "oklch(51% 0.2125 32.95)",
+          "oklch(63% 0.2125 32.95)",
+          "oklch(75% 0.2125 32.95)",
+          "oklch(87% 0.1105 32.95)",
+          "oklch(95% 0.0425 32.95)"
+        ]
+      },
+      "brand-hover": {
+        "role": "primary",
+        "displayName": "Brand Hover",
+        "canonical": "#ef4625",
+        "tonalRamp": [
+          "oklch(15% 0.0301 32.93)",
+          "oklch(27% 0.1023 32.93)",
+          "oklch(39% 0.1745 32.93)",
+          "oklch(51% 0.2106 32.93)",
+          "oklch(63% 0.2106 32.93)",
+          "oklch(75% 0.2106 32.93)",
+          "oklch(87% 0.1095 32.93)",
+          "oklch(95% 0.0421 32.93)"
+        ]
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "Blue",
+        "canonical": "#5694ff",
+        "tonalRamp": [
+          "oklch(15% 0.0245 260.55)",
+          "oklch(27% 0.0831 260.55)",
+          "oklch(39% 0.1418 260.55)",
+          "oklch(51% 0.1712 260.55)",
+          "oklch(63% 0.1712 260.55)",
+          "oklch(75% 0.1712 260.55)",
+          "oklch(87% 0.0890 260.55)",
+          "oklch(95% 0.0342 260.55)"
+        ]
+      },
+      "blue-ink": {
+        "role": "secondary",
+        "displayName": "Blue Ink",
+        "canonical": "#2552a0",
+        "tonalRamp": [
+          "oklch(15% 0.0195 260.57)",
+          "oklch(27% 0.0661 260.57)",
+          "oklch(39% 0.1128 260.57)",
+          "oklch(51% 0.1362 260.57)",
+          "oklch(63% 0.1362 260.57)",
+          "oklch(75% 0.1362 260.57)",
+          "oklch(87% 0.0708 260.57)",
+          "oklch(95% 0.0272 260.57)"
+        ]
+      },
+      "link": {
+        "role": "secondary",
+        "displayName": "Link",
+        "canonical": "#b8351d",
+        "tonalRamp": [
+          "oklch(15% 0.0245 32.59)",
+          "oklch(27% 0.0833 32.59)",
+          "oklch(39% 0.1422 32.59)",
+          "oklch(51% 0.1716 32.59)",
+          "oklch(63% 0.1716 32.59)",
+          "oklch(75% 0.1716 32.59)",
+          "oklch(87% 0.0892 32.59)",
+          "oklch(95% 0.0343 32.59)"
+        ]
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Bg",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(27% 0.0000 89.88)",
+          "oklch(39% 0.0000 89.88)",
+          "oklch(51% 0.0000 89.88)",
+          "oklch(63% 0.0000 89.88)",
+          "oklch(75% 0.0000 89.88)",
+          "oklch(87% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "#f6f6f5",
+        "tonalRamp": [
+          "oklch(15% 0.0002 106.42)",
+          "oklch(27% 0.0006 106.42)",
+          "oklch(39% 0.0011 106.42)",
+          "oklch(51% 0.0013 106.42)",
+          "oklch(63% 0.0013 106.42)",
+          "oklch(75% 0.0013 106.42)",
+          "oklch(87% 0.0007 106.42)",
+          "oklch(95% 0.0003 106.42)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft",
+        "canonical": "#fff1ec",
+        "tonalRamp": [
+          "oklch(15% 0.0024 40.80)",
+          "oklch(27% 0.0081 40.80)",
+          "oklch(39% 0.0138 40.80)",
+          "oklch(51% 0.0166 40.80)",
+          "oklch(63% 0.0166 40.80)",
+          "oklch(75% 0.0166 40.80)",
+          "oklch(87% 0.0086 40.80)",
+          "oklch(95% 0.0033 40.80)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1b1b1b",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(27% 0.0000 89.88)",
+          "oklch(39% 0.0000 89.88)",
+          "oklch(51% 0.0000 89.88)",
+          "oklch(63% 0.0000 89.88)",
+          "oklch(75% 0.0000 89.88)",
+          "oklch(87% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#626262",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(27% 0.0000 89.88)",
+          "oklch(39% 0.0000 89.88)",
+          "oklch(51% 0.0000 89.88)",
+          "oklch(63% 0.0000 89.88)",
+          "oklch(75% 0.0000 89.88)",
+          "oklch(87% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#dededb",
+        "tonalRamp": [
+          "oklch(15% 0.0006 106.48)",
+          "oklch(27% 0.0020 106.48)",
+          "oklch(39% 0.0034 106.48)",
+          "oklch(51% 0.0040 106.48)",
+          "oklch(63% 0.0040 106.48)",
+          "oklch(75% 0.0040 106.48)",
+          "oklch(87% 0.0021 106.48)",
+          "oklch(95% 0.0008 106.48)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Homepage hero."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Story and component headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Long-form explanation."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Anchor-based calls to action."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dropdown",
+        "value": "0 16px 50px #1b1b1b26",
+        "purpose": "Desktop navigation."
+      },
+      {
+        "name": "orbit-label",
+        "value": "0 6px 18px #1b1b1b09",
+        "purpose": "Illustration labels."
+      },
+      {
+        "name": "coral-ring",
+        "value": "16px 20px 46px -22px #dd4c3240",
+        "purpose": "Ring depth."
+      },
+      {
+        "name": "mobile-nav",
+        "value": "0 20px 25px #1b1b1b0a",
+        "purpose": "Expanded navigation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Story image easing."
+      },
+      {
+        "name": "action-transition",
+        "value": "160ms ease",
+        "purpose": "Buttons and service row hover."
+      },
+      {
+        "name": "story-transition",
+        "value": "450ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Story image scale to 1.035."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-min",
+        "value": "1500px"
+      },
+      {
+        "name": "compact-max",
+        "value": "1180px"
+      },
+      {
+        "name": "navigation-max",
+        "value": "980px"
+      },
+      {
+        "name": "mobile-max",
+        "value": "760px"
+      }
+    ],
+    "tonalRampNote": "Synthesized eight-step OKLCH previews with reduced chroma at the ends; documentation extensions, not additional app color tokens.",
+    "focus": {
+      "value": "3px solid #2552a0",
+      "linksOffset": "5px",
+      "controlsOffset": "3px"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "description": "Anchor action using the shared pill anatomy.",
+      "html": "<a class=\"ds-primary\" href=\"#inquiry\">Discuss your project</a>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;justify-content:center;gap:28px;min-height:52px;box-sizing:border-box;padding:14px 25px;border:1.5px solid transparent;border-radius:30px;font:500 14px/1.4 Poppins,sans-serif;text-decoration:none;cursor:pointer;transition:background 160ms ease,color 160ms ease;background:#ff5433;color:#1b1b1b;border-color:transparent}.ds-primary:hover,.ds-primary:active{background:#ef4625;color:#1b1b1b}.ds-primary:focus-visible{outline:3px solid #2552a0;outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none;animation:none}}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "description": "Anchor action using the shared pill anatomy.",
+      "html": "<a class=\"ds-secondary\" href=\"#inquiry\">Discuss your project</a>",
+      "css": ".ds-secondary{display:inline-flex;align-items:center;justify-content:center;gap:28px;min-height:52px;box-sizing:border-box;padding:14px 25px;border:1.5px solid transparent;border-radius:30px;font:500 14px/1.4 Poppins,sans-serif;text-decoration:none;cursor:pointer;transition:background 160ms ease,color 160ms ease;background:transparent;color:#1b1b1b;border-color:#1b1b1b}.ds-secondary:hover,.ds-secondary:active{background:#1b1b1b;color:#fff}.ds-secondary:focus-visible{outline:3px solid #2552a0;outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-secondary{transition:none;animation:none}}",
+      "refersTo": "button-secondary"
+    },
+    {
+      "name": "Light action",
+      "kind": "button",
+      "description": "Anchor action using the shared pill anatomy.",
+      "html": "<a class=\"ds-light\" href=\"#inquiry\">Discuss your project</a>",
+      "css": ".ds-light{display:inline-flex;align-items:center;justify-content:center;gap:28px;min-height:52px;box-sizing:border-box;padding:14px 25px;border:1.5px solid transparent;border-radius:30px;font:500 14px/1.4 Poppins,sans-serif;text-decoration:none;cursor:pointer;transition:background 160ms ease,color 160ms ease;background:#fff;color:#1b1b1b;border-color:transparent}.ds-light:hover,.ds-light:active{background:#ef4625;color:#1b1b1b}.ds-light:focus-visible{outline:3px solid #2552a0;outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-light{transition:none;animation:none}}",
+      "refersTo": "button-light"
+    },
+    {
+      "name": "Inquiry input",
+      "kind": "input",
+      "description": "Labelled field with visible border and focus.",
+      "html": "<label class=\"ds-field\">Email<input class=\"ds-input\" type=\"email\" placeholder=\"you@company.com\"></label>",
+      "css": ".ds-field{display:grid;gap:8px;color:#1b1b1b;font:14px/1.75 \"Open Sans\",sans-serif}.ds-input{box-sizing:border-box;width:100%;min-height:50px;padding:14px 16px;border:1px solid #b9b9b3;border-radius:7px;background:#fff;color:#1b1b1b;font:400 14px/1.75 \"Open Sans\",sans-serif}.ds-input::placeholder{color:#696963;opacity:1}.ds-input:hover,.ds-input:active{border-color:#b9b9b3}.ds-input:focus-visible{outline:3px solid #2552a0;outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-field,.ds-input{transition:none;animation:none}}",
+      "refersTo": "input"
+    },
+    {
+      "name": "Navigation item",
+      "kind": "nav",
+      "description": "Current-page navigation with coral underline.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><a class=\"ds-nav-link\" aria-current=\"page\" href=\"#remote\">Remote development</a><a class=\"ds-nav-link\" href=\"#stories\">Customer stories</a></nav>",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;gap:29px;background:#fff;color:#1b1b1b;font:500 12px/1.75 Poppins,sans-serif}.ds-nav-link{display:flex;align-items:center;min-height:48px;color:inherit;text-decoration:none}.ds-nav-link[aria-current=\"page\"]{text-decoration:underline;text-decoration-color:#ff5433;text-underline-offset:8px}.ds-nav-link:hover,.ds-nav-link:active{text-decoration-thickness:1px}.ds-nav-link:focus-visible{outline:3px solid #2552a0;outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-nav,.ds-nav-link{transition:none;animation:none}}"
+    },
+    {
+      "name": "Technology tag",
+      "kind": "chip",
+      "description": "Noninteractive story metadata.",
+      "html": "<span class=\"ds-tag\">React Native</span>",
+      "css": ".ds-tag{display:inline-flex;align-items:center;min-height:26px;box-sizing:border-box;border:1px solid #d3d3ce;border-radius:20px;padding:2px 11px;color:#565650;font:400 10px/1.5 \"Open Sans\",sans-serif}@media(prefers-reduced-motion:reduce){.ds-tag{transition:none;animation:none}}"
+    },
+    {
+      "name": "Story card",
+      "kind": "card",
+      "description": "Source-led story with abstract art.",
+      "html": "<article class=\"ds-story\"><div class=\"ds-art\"><span>Connected<br>delivery.</span><i class=\"ds-ring\"></i></div><div class=\"ds-copy\"><h3><a class=\"ds-story-link\" href=\"#story\">A remote team. A connected guest experience.</a></h3><span class=\"ds-category\">Remote delivery</span><p>A distributed team supporting an integrated guest platform.</p></div></article>",
+      "css": ".ds-story{max-width:530px;color:#1b1b1b;font:14px/1.8 \"Open Sans\",sans-serif}.ds-art{position:relative;isolation:isolate;aspect-ratio:1.5;overflow:hidden;border-radius:14px;background:#ead9d0;display:flex;align-items:center;padding:11%;box-sizing:border-box}.ds-art>span{font:500 32px/1.25 Poppins,sans-serif;letter-spacing:-.04em}.ds-ring{position:absolute;width:70%;aspect-ratio:1;right:-20%;bottom:-24%;border:42px solid #ff5433;border-radius:50%;z-index:-1}.ds-copy{padding:24px 0 8px}.ds-category{font-size:11px;color:#626262}.ds-copy h3{margin:10px 0 12px;font:600 23px/1.35 Poppins,sans-serif;letter-spacing:-.025em}.ds-story-link{color:inherit;text-decoration:none}.ds-story-link:hover,.ds-story-link:active{text-decoration:underline}.ds-story-link:focus-visible{outline:3px solid #2552a0;outline-offset:3px}.ds-copy p{margin:0;color:#626262}@media(prefers-reduced-motion:reduce){.ds-art,.ds-category,.ds-copy,.ds-ring,.ds-story,.ds-story-link{transition:none;animation:none}}"
+    },
+    {
+      "name": "Engagement model panel",
+      "kind": "custom",
+      "description": "Soft-coral context beside model selection.",
+      "html": "<section class=\"ds-model\"><div class=\"ds-diagram\"><span>Your team</span><i></i><span>Marici</span></div><h3>Fully distributed</h3><p>A cross-functional team working across locations, with shared ownership and clear communication.</p><a class=\"ds-model-link\" href=\"#inquiry\">Discuss this model <svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6 6 6-6 6\"/></svg></a></section>",
+      "css": ".ds-model{box-sizing:border-box;max-width:570px;padding:36px 38px;border-radius:16px;background:#fff1ec;color:#1b1b1b;font:14px/1.75 \"Open Sans\",sans-serif}.ds-diagram{display:flex;align-items:center;justify-content:center;height:90px}.ds-diagram span{display:flex;align-items:center;justify-content:center;width:90px;min-height:62px;border:1px solid #1b1b1b;border-radius:45px;background:#fff;font-size:12px}.ds-diagram span:last-child{background:#ff5433;border-color:transparent}.ds-diagram i{width:70px;height:1px;background:#1b1b1b}.ds-model h3{margin:20px 0 12px;font:600 23px/1.35 Poppins,sans-serif;letter-spacing:-.025em}.ds-model p{margin:0 0 16px}.ds-model-link{display:inline-flex;gap:13px;align-items:center;min-height:44px;color:inherit;font-size:14px;font-weight:600;text-decoration:none}.ds-model-link:hover,.ds-model-link:active{text-decoration:underline}.ds-model-link:focus-visible{outline:3px solid #2552a0;outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-diagram,.ds-model,.ds-model-link{transition:none;animation:none}}",
+      "refersTo": "model-panel"
+    }
+  ],
+  "narrative": {
+    "northStar": "Connected remote delivery",
+    "overview": "Marici feels open, practical and connected. Generous white space, direct headlines and a coral ring turn distributed work into a clear visual relationship between people, product and delivery. The North Star is a descriptive name for the implemented system, not a separate brand proposition or a claim of user approval of that name.\n\nThe user selected the original Marici identity and direct code implementation with browser review. Preserve the original wordmark, coral and blue accents, and independent brand expression. The Helios relationship belongs in explanatory content and the shared footer. The proposed navy masterbrand treatment was not selected.",
+    "keyCharacteristics": [
+      "Original coral and blue identity on a white canvas.",
+      "Spacious typography and clear service hierarchy.",
+      "Rings and connecting lines explain collaboration.",
+      "Evidence-led stories with restrained imagery."
+    ],
+    "rules": [],
+    "dos": [
+      "Do preserve the original Marici wordmark and coral `#ff5433` / blue `#5694ff` identity.",
+      "Do use charcoal `#1b1b1b` on bright coral actions and darker companion colors for small accent text.",
+      "Do use Poppins for headings and Open Sans for body copy, keeping locally served fonts.",
+      "Do preserve visible focus, native control semantics, responsive wrapping and reduced-motion behavior.",
+      "Do use sourced, anonymised stories and original imagery without invented client proof."
+    ],
+    "donts": [
+      "Don't replace the selected identity with the proposed navy masterbrand treatment.",
+      "Don't treat decorative pale borders or color alone as sufficient interaction cues.",
+      "Don't add unconfirmed product offers, digital marketing, client logos, metrics or testimonials.",
+      "Don't imply an email draft, local assessment or remembered filename has been submitted or uploaded."
+    ]
+  }
+}

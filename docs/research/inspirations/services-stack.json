@@ -1,0 +1,612 @@
+{
+  "name": "services-stack",
+  "url": "https://21st.dev/@ivarunchaudhary/components/services-stack",
+  "status": 200,
+  "title": "Services Stack | Community Components | 21st",
+  "text": "Library\nProduct\nPricing\nSearch\n⌘K\nLog in\nGet 21st free\nLibrary\nServices Stack\n\nVarun Chaudhary\n\nServices Stack\n\nComponent\n•\n191\n\nCopy prompt\nPreview\nAbout\n\nScroll-stacked services section: sticky full-height panels whose cards shrink and fade as the next one slides over, a cross-fading photo background with film grain, and a looping line drawing per service that acts out each capability while the matching chip lights up.\n\nBuilt with React and Tailwind. Copy the prompt and paste it into Claude Code, Cursor or Lovable: your agent adds Services Stack to your project and fits it to your theme.\n\nCode\n\nHow Services Stack is used: the demo's code. The component's own source comes with a free account.\n\nUsage.tsx\n\nimport { ServicesStack } from \"@/components/ui/services-stack\";\n\nexport default function DemoOne() {\n  return (\n    <div className=\"w-full bg-[#0b0f4a]\">\n      <ServicesStack />\n    </div>\n  );\n}\n\nDependencies\nclsx\ntailwind-merge\nAuthor\n@ivarunchaudhary\nLicense\nMIT License\nPublished\n9/27/2026\nMore by Varun Chaudhary\nView all\nSocial Preview\n1\nFerrofluid\nExplore more\nChart components210\n\n© 2026 21st\n\nBacked by YC\n\nProduct\n\nLibrary\n21st AI\nDesign Bug Bot\nCLI & MCP\nPricing\n\nLibrary\n\nComponents\nTemplates\nThemes\nApps\nIcons\n\nResources\n\nWhat's new\nPublish\n\nCompany\n\nContact\nPrivacy\nTerms\nX (Twitter)\nGitHub\nLibraries\nAceternity UI\nMagic UI\nshadcn/ui\nOrigin UI\nGeist\nKokonut UI\n8bitcn\nKibo UI\nReUI\nHextaUI\nComponents by category\nAccordions\nAI Chats\nAlerts\nAnimated Heroes\nAnnouncements\nAvatars\nBackgrounds\nBadges\nBorders\nButtons\nCalendars\nCalls to Action\nCards\nCarousels\nCharts & Data Viz\nCheckboxes\nClients\nComparisons\nCursors\nDashboards\nDate Pickers\nDialogs / Modals\nDocks\nDropdowns\nEmpty States\nFAQs\nFeatures\nFile Trees\nFile Uploads\nFooters\nForms\nGalleries\nGlobes\nGradients\nGrids & Bento\nHeroes\nHooks\nIcons\nImages\nInputs\nIsometric\nLinks\nLists\nMaps\nMarquees\nMenus\nNavigation Menus\nNotifications\nNumbers\nOnboarding\nPaginations\nPopovers\nPricing Sections\nProfiles\nProgress\nRadio Groups\nScroll Areas\nSearch Bars\nSelects\nShaders\nSidebars\nSign Ins\nSign ups\nSliders\nSpinner Loaders\nStats & KPIs\nSteppers\nTables\nTabs\nTags\nTeam Sections\nTestimonials\nText Areas\nTexts\nTimelines\nToasts\nToggles\nTooltips\nVideos",
+  "headings": [
+    {
+      "text": "Services Stack",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "32px",
+      "weight": "600",
+      "color": "oklch(0.17 0.005 286)"
+    },
+    {
+      "text": "Code",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "16px",
+      "weight": "500",
+      "color": "oklch(0.17 0.005 286)"
+    },
+    {
+      "text": "Dependencies",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "16px",
+      "weight": "500",
+      "color": "oklch(0.17 0.005 286)"
+    },
+    {
+      "text": "More by Varun Chaudhary",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "20px",
+      "weight": "500",
+      "color": "oklch(0.17 0.005 286)"
+    },
+    {
+      "text": "Explore more",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "18px",
+      "weight": "600",
+      "color": "oklch(0.17 0.005 286)"
+    }
+  ],
+  "body": {
+    "font": "\"General Sans\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif, \"General Sans\", Arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "background": "oklch(0.985 0.001 286)"
+  },
+  "links": [
+    {
+      "text": "Pricing",
+      "href": "https://21st.dev/pricing"
+    },
+    {
+      "text": "Library",
+      "href": "https://21st.dev/community/components"
+    },
+    {
+      "text": "Varun Chaudhary",
+      "href": "https://21st.dev/@ivarunchaudhary"
+    },
+    {
+      "text": "Preview",
+      "href": "https://cdn.21st.dev/varunjat640/services-stack/default/bundle.1790533209878-431d2bf5-6e04-46e9-a727-abf05611acf3.html"
+    },
+    {
+      "text": "clsx",
+      "href": "https://www.npmjs.com/package/clsx"
+    },
+    {
+      "text": "tailwind-merge",
+      "href": "https://www.npmjs.com/package/tailwind-merge"
+    },
+    {
+      "text": "View all",
+      "href": "https://21st.dev/@ivarunchaudhary"
+    },
+    {
+      "text": "Chart components210",
+      "href": "https://21st.dev/community/components/s/chart"
+    },
+    {
+      "text": "Backed by YC",
+      "href": "https://www.ycombinator.com/companies/21st"
+    },
+    {
+      "text": "Library",
+      "href": "https://21st.dev/community/components"
+    },
+    {
+      "text": "21st AI",
+      "href": "https://21st.dev/ai"
+    },
+    {
+      "text": "Design Bug Bot",
+      "href": "https://21st.dev/design-bug-bot"
+    },
+    {
+      "text": "CLI & MCP",
+      "href": "https://21st.dev/mcp"
+    },
+    {
+      "text": "Pricing",
+      "href": "https://21st.dev/pricing"
+    },
+    {
+      "text": "Components",
+      "href": "https://21st.dev/community/components"
+    },
+    {
+      "text": "Templates",
+      "href": "https://21st.dev/community/templates"
+    },
+    {
+      "text": "Themes",
+      "href": "https://21st.dev/community/themes"
+    },
+    {
+      "text": "Apps",
+      "href": "https://21st.dev/community/apps"
+    },
+    {
+      "text": "Icons",
+      "href": "https://21st.dev/community/icons"
+    },
+    {
+      "text": "What's new",
+      "href": "https://21st.dev/changelog"
+    },
+    {
+      "text": "Publish",
+      "href": "https://21st.dev/publish"
+    },
+    {
+      "text": "Contact",
+      "href": "mailto:support@21st.dev"
+    },
+    {
+      "text": "Privacy",
+      "href": "https://21st.dev/privacy"
+    },
+    {
+      "text": "Terms",
+      "href": "https://21st.dev/terms"
+    },
+    {
+      "text": "X (Twitter)",
+      "href": "https://x.com/21st_dev"
+    },
+    {
+      "text": "GitHub",
+      "href": "https://github.com/21st-dev"
+    },
+    {
+      "text": "Libraries",
+      "href": "https://21st.dev/community/libraries"
+    },
+    {
+      "text": "Aceternity UI",
+      "href": "https://21st.dev/@manuarora700/library/aceternity-ui"
+    },
+    {
+      "text": "Magic UI",
+      "href": "https://21st.dev/@dillionverma/library/magic-ui"
+    },
+    {
+      "text": "shadcn/ui",
+      "href": "https://21st.dev/@shadcn/library/shadcn-ui"
+    },
+    {
+      "text": "Origin UI",
+      "href": "https://21st.dev/@originui/library/origin-ui"
+    },
+    {
+      "text": "Geist",
+      "href": "https://21st.dev/@shugar/library/geist"
+    },
+    {
+      "text": "Kokonut UI",
+      "href": "https://21st.dev/@kokonutd/library/kokonut-ui"
+    },
+    {
+      "text": "8bitcn",
+      "href": "https://21st.dev/@theorcdev/library/8bitcn"
+    },
+    {
+      "text": "Kibo UI",
+      "href": "https://21st.dev/@haydenbleasel/library/kibo-ui"
+    },
+    {
+      "text": "ReUI",
+      "href": "https://21st.dev/@sean0205/library/reui"
+    },
+    {
+      "text": "HextaUI",
+      "href": "https://21st.dev/@preetsuthar17/library/hextaui"
+    },
+    {
+      "text": "Components by category",
+      "href": "https://21st.dev/community/components"
+    },
+    {
+      "text": "Accordions",
+      "href": "https://21st.dev/community/components/s/accordion"
+    },
+    {
+      "text": "AI Chats",
+      "href": "https://21st.dev/community/components/s/ai-chat"
+    },
+    {
+      "text": "Alerts",
+      "href": "https://21st.dev/community/components/s/alert"
+    },
+    {
+      "text": "Animated Heroes",
+      "href": "https://21st.dev/community/components/s/animated-hero"
+    },
+    {
+      "text": "Announcements",
+      "href": "https://21st.dev/community/components/s/announcement"
+    },
+    {
+      "text": "Avatars",
+      "href": "https://21st.dev/community/components/s/avatar"
+    },
+    {
+      "text": "Backgrounds",
+      "href": "https://21st.dev/community/components/s/background"
+    },
+    {
+      "text": "Badges",
+      "href": "https://21st.dev/community/components/s/badge"
+    },
+    {
+      "text": "Borders",
+      "href": "https://21st.dev/community/components/s/border"
+    },
+    {
+      "text": "Buttons",
+      "href": "https://21st.dev/community/components/s/button"
+    },
+    {
+      "text": "Calendars",
+      "href": "https://21st.dev/community/components/s/calendar"
+    },
+    {
+      "text": "Calls to Action",
+      "href": "https://21st.dev/community/components/s/cta"
+    },
+    {
+      "text": "Cards",
+      "href": "https://21st.dev/community/components/s/card"
+    },
+    {
+      "text": "Carousels",
+      "href": "https://21st.dev/community/components/s/carousel"
+    },
+    {
+      "text": "Charts & Data Viz",
+      "href": "https://21st.dev/community/components/s/data-visualization"
+    },
+    {
+      "text": "Checkboxes",
+      "href": "https://21st.dev/community/components/s/checkbox"
+    },
+    {
+      "text": "Clients",
+      "href": "https://21st.dev/community/components/s/clients"
+    },
+    {
+      "text": "Comparisons",
+      "href": "https://21st.dev/community/components/s/comparison"
+    },
+    {
+      "text": "Cursors",
+      "href": "https://21st.dev/community/components/s/cursor"
+    },
+    {
+      "text": "Dashboards",
+      "href": "https://21st.dev/community/components/s/dashboard"
+    },
+    {
+      "text": "Date Pickers",
+      "href": "https://21st.dev/community/components/s/date-picker"
+    },
+    {
+      "text": "Dialogs / Modals",
+      "href": "https://21st.dev/community/components/s/modal"
+    },
+    {
+      "text": "Docks",
+      "href": "https://21st.dev/community/components/s/dock"
+    },
+    {
+      "text": "Dropdowns",
+      "href": "https://21st.dev/community/components/s/dropdown"
+    },
+    {
+      "text": "Empty States",
+      "href": "https://21st.dev/community/components/s/empty-state"
+    },
+    {
+      "text": "FAQs",
+      "href": "https://21st.dev/community/components/s/faq"
+    },
+    {
+      "text": "Features",
+      "href": "https://21st.dev/community/components/s/features"
+    },
+    {
+      "text": "File Trees",
+      "href": "https://21st.dev/community/components/s/file-tree"
+    },
+    {
+      "text": "File Uploads",
+      "href": "https://21st.dev/community/components/s/upload-download"
+    },
+    {
+      "text": "Footers",
+      "href": "https://21st.dev/community/components/s/footer"
+    },
+    {
+      "text": "Forms",
+      "href": "https://21st.dev/community/components/s/form"
+    },
+    {
+      "text": "Galleries",
+      "href": "https://21st.dev/community/components/s/gallery"
+    },
+    {
+      "text": "Globes",
+      "href": "https://21st.dev/community/components/s/globe"
+    },
+    {
+      "text": "Gradients",
+      "href": "https://21st.dev/community/components/s/gradient"
+    },
+    {
+      "text": "Grids & Bento",
+      "href": "https://21st.dev/community/components/s/grid"
+    },
+    {
+      "text": "Heroes",
+      "href": "https://21st.dev/community/components/s/hero"
+    },
+    {
+      "text": "Hooks",
+      "href": "https://21st.dev/community/components/s/hook"
+    },
+    {
+      "text": "Icons",
+      "href": "https://21st.dev/community/components/s/icon"
+    },
+    {
+      "text": "Images",
+      "href": "https://21st.dev/community/components/s/image"
+    },
+    {
+      "text": "Inputs",
+      "href": "https://21st.dev/community/components/s/input"
+    },
+    {
+      "text": "Isometric",
+      "href": "https://21st.dev/community/components/s/isometric"
+    },
+    {
+      "text": "Links",
+      "href": "https://21st.dev/community/components/s/link"
+    },
+    {
+      "text": "Lists",
+      "href": "https://21st.dev/community/components/s/list"
+    },
+    {
+      "text": "Maps",
+      "href": "https://21st.dev/community/components/s/map"
+    },
+    {
+      "text": "Marquees",
+      "href": "https://21st.dev/community/components/s/marquee"
+    },
+    {
+      "text": "Menus",
+      "href": "https://21st.dev/community/components/s/menu"
+    },
+    {
+      "text": "Navigation Menus",
+      "href": "https://21st.dev/community/components/s/navigation-menu"
+    },
+    {
+      "text": "Notifications",
+      "href": "https://21st.dev/community/components/s/notification"
+    },
+    {
+      "text": "Numbers",
+      "href": "https://21st.dev/community/components/s/number"
+    },
+    {
+      "text": "Onboarding",
+      "href": "https://21st.dev/community/components/s/onboarding"
+    },
+    {
+      "text": "Paginations",
+      "href": "https://21st.dev/community/components/s/pagination"
+    },
+    {
+      "text": "Popovers",
+      "href": "https://21st.dev/community/components/s/popover"
+    },
+    {
+      "text": "Pricing Sections",
+      "href": "https://21st.dev/community/components/s/pricing-section"
+    },
+    {
+      "text": "Profiles",
+      "href": "https://21st.dev/community/components/s/profile"
+    },
+    {
+      "text": "Progress",
+      "href": "https://21st.dev/community/components/s/progress"
+    },
+    {
+      "text": "Radio Groups",
+      "href": "https://21st.dev/community/components/s/radio-group"
+    },
+    {
+      "text": "Scroll Areas",
+      "href": "https://21st.dev/community/components/s/scroll-area"
+    },
+    {
+      "text": "Search Bars",
+      "href": "https://21st.dev/community/components/s/search"
+    },
+    {
+      "text": "Selects",
+      "href": "https://21st.dev/community/components/s/select"
+    },
+    {
+      "text": "Shaders",
+      "href": "https://21st.dev/community/components/s/shader"
+    },
+    {
+      "text": "Sidebars",
+      "href": "https://21st.dev/community/components/s/sidebar"
+    },
+    {
+      "text": "Sign Ins",
+      "href": "https://21st.dev/community/components/s/sign-in"
+    }
+  ],
+  "animations": [
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "background-color, color, box-shadow, filter, scale",
+      "duration": "0.18s, 0.18s, 0.18s, 0.18s, 0.12s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform, -webkit-backdrop-filter, backdrop-filter",
+      "duration": "0.2s, 0.2s, 0s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity",
+      "duration": "0.5s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity",
+      "duration": "0.5s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    }
+  ],
+  "media": [
+    {
+      "tag": "IMG",
+      "src": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/render/image/public/users/user_2zdDZF4k4FyEbrowUCcYWw2n1B6/avatar.jpeg?width=72&height=72&resize=cover&quality=75",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=1080,quality=75,format=webp/https://cdn.21st.dev/user_2zdDZF4k4FyEbrowUCcYWw2n1B6/services-stack/default/preview.1790596462874.webp",
+      "alt": "Services Stack preview"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/ivarunchaudhary/social-preview/default/preview.1790657789155-31ef2e1c-46ea-472a-a735-3e5588ca4418.png",
+      "alt": "Social Preview"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/render/image/public/users/user_2zdDZF4k4FyEbrowUCcYWw2n1B6/avatar.jpeg?width=40&height=40&resize=cover&quality=75",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/ivarunchaudhary/ferrofluid/default/preview.1790657826766-f953cdb8-f836-43bf-a130-57c6ce2e4a97.png",
+      "alt": "Ferrofluid"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/render/image/public/users/user_2zdDZF4k4FyEbrowUCcYWw2n1B6/avatar.jpeg?width=40&height=40&resize=cover&quality=75",
+      "alt": ""
+    }
+  ],
+  "embeds": [
+    "https://cdn.21st.dev/varunjat640/services-stack/default/bundle.1790533209878-431d2bf5-6e04-46e9-a727-abf05611acf3.html"
+  ]
+}

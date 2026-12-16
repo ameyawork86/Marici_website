@@ -1,0 +1,434 @@
+🏆 Milestone
+Simform - Global Finalist at the 2026 Microsoft Partner of the Year Awards
+
+Our work on AI agents in field operations was recognized in the Innovate with Azure AI Apps and Agents category.
+
+Read More
+Services
+Industries
+AI Accelerators
+Resources
+Why Simform
+About Us
+Contact Us
+The Simform Blog
+News & Insights
+Behind Simform’s Global Finalist Recognition at the 2026 Microsoft Partner of the Year Awards
+
+We are happy to share that Simform has been named a finalist for the 2026 Microsoft...
+
+By Rajat Bigghe
+
+11 Nov, 2026
+
+News & Insights
+Inside the AI-native delivery practice behind Simform’s CRN 2026 AI Innovators Recognition
+
+We are pleased to share that Simform has been named to CRN’s 2026 AI Innovators list...
+
+By Rohit Akiwatkar
+
+27 Oct, 2026
+
+News & Insights
+What Simform’s Claude Select Partner Status Means for AI-Native Product Engineering
+
+Simform has been named a Select partner in the Services Track of Anthropic’s Claude Partner Network....
+
+By Rohit Akiwatkar
+
+21 Oct, 2026
+
+Product Engineering
+Cloud and DevOps
+Data Engineering
+AI and ML
+Digital & Experience Engineering
+News & Insights
+Select Category
+Apply
+Product Engineering
+
+Product engineering is our craft. It's what we do and how we think. Learn more about how we integrate design, business, and technology to build great software together.
+
+Product Engineering
+How to Structure Long-term Product Engineering Partnerships for Sustained Product Velocity
+
+Most enterprises can find a product engineering partner who ships a strong first release. The harder...
+
+By Hiren Dhaduk
+
+31 Jul, 2026
+
+Product Engineering
+How to Choose a Product Engineering Partner: A Tactical Guide for SaaS Teams and ISVs
+
+Your roadmap is committed to the board. Your senior hiring pipeline isn’t keeping up, a senior...
+
+By Hiren Dhaduk
+
+28 Jul, 2026
+
+Product Engineering
+Scaling a Fintech Platform: What Fails First and How to Fix It
+
+When it comes to fintech platforms, what works at MVP or Series A stage often starts cracking...
+
+By Hiren Dhaduk
+
+10 Dec, 2025
+
+Application Modernization
+A Guide to Modernizing Legacy Systems in Healthcare
+
+Many healthcare providers still run critical workflows on systems that were not built for modern interoperability,...
+
+By Hiren Dhaduk
+
+23 Feb, 2026
+
+Product Engineering
+8 Reasons Why Software Product Engineering Projects Fail and How to Avoid Them
+
+In June 2024, a New York Stock Exchange glitch caused extreme price distortions and led Interactive...
+
+By Hiren Dhaduk
+
+20 Feb, 2026
+
+Product Engineering
+CTO’s Guide to the Total Cost of Ownership (TCO) of a Digital Product
+
+When it comes to evaluating technological investments, ROI is a standard practice. Yet, to derive an...
+
+By Hiren Dhaduk
+
+3 Jan, 2025
+
+Read more articles
+Ebook
+Digital Product Engineering Objectives That Move The Business Forward
+
+A practical approach to digital product engineering that ties every decision to business impact. Discover how to prioritize, scale efficiently, and deliver measurable outcomes from your engineering investments.
+
+Download
+Cloud and DevOps
+
+Cloud and DevOps lay the foundation of digital transformation. Master them by learning lesser-known strategies, industry best practices, and lessons from tech giants.
+
+Data Engineering
+How to decide when an enterprise agent needs the Copilot harness and when it needs your own code
+
+Simform's engineering team ran one accounts-payable job on three Microsoft Foundry agent options (a prompt agent,...
+
+By Ritesh Shah
+
+2 Dec, 2026
+
+Data Engineering
+How to modernize a data warehouse with Microsoft Fabric
+
+Organizations whose AI projects succeed spend up to four times more of their revenue on data...
+
+By Hiren Dhaduk
+
+17 Nov, 2026
+
+Data Engineering
+Microsoft Fabric Operating Model Problem: Organizational Design Over Architecture
+
+Microsoft Fabric is often positioned as a technology simplifier, and that part is true. It compresses...
+
+By Anamika Shaw
+
+26 Mar, 2026
+
+Cloud and DevOps
+Designing an Azure cost optimization strategy with a managed services lens
+
+In Azure, cloud cost is not just a financial outcome. It is a by-product of design. By...
+
+By Hiren Dhaduk
+
+23 Feb, 2026
+
+Cloud and DevOps
+Establishing an Azure Management and Governance Baseline Through Managed Services Engagements
+
+Azure governance is rarely missing on paper. Most estates already have landing zones, policies, RBAC patterns,...
+
+By Hiren Dhaduk
+
+10 Feb, 2026
+
+Cloud and DevOps
+Azure Enables Governance at Scale; Managed Services Model Sustains It
+
+Cloud adoption delivers clear advantages in scalability, flexibility, and speed. For most mid-market companies and enterprises...
+
+By Hiren Dhaduk
+
+22 Dec, 2025
+
+Read more articles
+Data Engineering
+
+Data is your most valuable resource. Get a deep-dive into engineering strategies, processes and best practices to make the most of your data.
+
+Data Engineering
+How to decide when an enterprise agent needs the Copilot harness and when it needs your own code
+
+Simform's engineering team ran one accounts-payable job on three Microsoft Foundry agent options (a prompt agent,...
+
+By Ritesh Shah
+
+2 Dec, 2026
+
+Data Engineering
+How to modernize a data warehouse with Microsoft Fabric
+
+Organizations whose AI projects succeed spend up to four times more of their revenue on data...
+
+By Hiren Dhaduk
+
+17 Nov, 2026
+
+Data Engineering
+Microsoft Fabric Operating Model Problem: Organizational Design Over Architecture
+
+Microsoft Fabric is often positioned as a technology simplifier, and that part is true. It compresses...
+
+By Anamika Shaw
+
+26 Mar, 2026
+
+Data Engineering
+Stream Processing: How it Works, Use Cases & Popular Frameworks
+
+Here’s an interesting (and most familiar) analogy for stream processing: it is human. Most activities we...
+
+By Hiren Dhaduk
+
+9 Dec, 2025
+
+Data Engineering
+Transforming Analytics Through Modern Data Architecture with Azure
+
+Businesses today face an overwhelming flood of data from sources like IoT sensors, mobile apps, and...
+
+By Hiren Dhaduk
+
+3 Feb, 2026
+
+Data Engineering
+Turning Data Chaos into Data Harmony: A Guide to Build Data Pipeline Seamlessly
+
+How does Starbucks transform a mundane $5 latte purchase into an addictive, brand-building experience that keeps...
+
+By Hiren Dhaduk
+
+16 Jan, 2026
+
+Read more articles
+AI and ML
+
+AI is reshaping tech, business, and human life. Find out what's new in gen AI and ML to improve productivity, customer satisfaction, and operational efficiency.
+
+AI/ML Development
+Agentic AI in Financial Services: Finance and Compliance Workflows
+
+Agentic AI is most useful in financial services where workflows follow clear policies but still need...
+
+By Hiren Dhaduk
+
+30 Nov, 2026
+
+AI/ML Development
+Newsletter
+4 Security Gaps in Your AI Agents and Which to Close First
+
+In Copilot Studio, an analyst can build an agent, connect it to company data, and share...
+
+By Hiren Dhaduk
+
+16 Oct, 2026
+
+AI/ML Development
+Enterprise AI Use Cases: Production, Outcomes, and Failure Modes
+
+Most enterprise AI content catalogues what AI could do. The harder question in 2026 is what...
+
+By Hiren Dhaduk
+
+11 Aug, 2026
+
+AI/ML Development
+Azure Agentic AI: Building Autonomous Agents on the Microsoft Stack 
+
+Building agentic AI solutions on Azure starts with defining how agents will access enterprise context, maintain...
+
+By Hiren Dhaduk
+
+5 Aug, 2026
+
+AI/ML Development
+What to Look for in an Agentic AI Development Partner
+
+Every agentic AI vendor now seems to promise autonomous agents, multi-agent orchestration, and rapid transformation, mostly supported by an impressive demo. For...
+
+By Hiren Dhaduk
+
+23 Jul, 2026
+
+AI/ML Development
+How to Build Enterprise-Grade Agentic AI Systems That Survive Production
+
+Most agentic AI systems do not fail in production because the model suddenly becomes less capable....
+
+By Hiren Dhaduk
+
+22 Jul, 2026
+
+Read more articles
+Digital & Experience Engineering
+
+Reliable tech is at the foundation of any successful digital product. Find the best technologies for specific use cases and dig into processes that guarantee results.
+
+Digital & Experience Engineering
+A Master Guide to Progressive Web App Development       
+
+User experience is like the customer service of a restaurant. A restaurant may have the best...
+
+By Hiren Dhaduk
+
+20 Jan, 2026
+
+Software Testing & QA
+Web Application Testing: Types, Process, and Best Practices
+
+In 2020, Robinhood, a popular trading app, experienced a major outage that left millions of users...
+
+By Hardik Shah
+
+21 Jan, 2025
+
+Digital & Experience Engineering
+Angular vs Vue: Choosing the Right Frontend Framework
+
+Starting with jQuery, a JavaScript library released in 2006 for building interactive web apps, frontend development...
+
+By Hiren Dhaduk
+
+30 Dec, 2025
+
+Digital & Experience Engineering
+Frontend Architecture and How to Improve its Design
+
+When Airbnb introduced new experiences across its product, the challenge was not only UI polish. It...
+
+By Hiren Dhaduk
+
+6 Jan, 2026
+
+Digital & Experience Engineering
+Angular vs React: Which to Choose for Your Front End in 2024?
+
+Some say comparing Angular and React is like comparing apples to oranges. Angular is a JavaScript...
+
+By Hiren Dhaduk
+
+6 Apr, 2023
+
+Digital & Experience Engineering
+Node.js Performance: Best Ways to Notch Up the Application Speed
+
+The market popularity of a web application directly or indirectly depends on the performance of its...
+
+By Hiren Dhaduk
+
+1 Mar, 2023
+
+Read more articles
+News & Insights
+
+The tech landscape is ever-evolving. Stay on top of technological trends, discover new technologies, and learn from the success stories in the digital world.
+
+News & Insights
+Simform Recognized as the Highest Aspirant in Everest Group’s 2026 Hi-tech SPES PEAK Matrix® Assessment
+
+Everest Group has positioned Simform as a high-ranked Aspirant in its Software Product Engineering Services (SPES)...
+
+By Rohit Akiwatkar
+
+10 Dec, 2026
+
+News & Insights
+Simform Recognized in Four G2 Winter 2027 Grid® Reports across the Digital Transformation Lifecycle
+
+We are pleased to share that Simform has been recognized in G2's Winter 2027 Grid® Reports...
+
+By Hardik Shah
+
+3 Dec, 2026
+
+News & Insights
+Microsoft Ignite 2026 Key Takeaways for Enterprise AI Leaders
+
+If I had to give enterprise leaders one piece of advice for 2027 after Microsoft Ignite,...
+
+By Orod Arbabzadeh
+
+26 Nov, 2026
+
+Newsletter
+What Every New AI Agent Can Reuse, and What Should Stay Unique to Each One
+
+Agent programs tend to grow one project at a time, and each new project rebuilds what...
+
+By Hiren Dhaduk
+
+26 Nov, 2026
+
+Newsletter
+How Much Autonomy Should You Give Your Data Agents?
+
+Microsoft, Databricks, and Snowflake each shipped agents this year that can build and repair data pipelines,...
+
+By Hiren Dhaduk
+
+26 Nov, 2026
+
+News & Insights
+Behind Simform’s Global Finalist Recognition at the 2026 Microsoft Partner of the Year Awards
+
+We are happy to share that Simform has been named a finalist for the 2026 Microsoft...
+
+By Rajat Bigghe
+
+11 Nov, 2026
+
+Read more articles
+About Simform
+About Us
+Why Simform?
+Careers
+Contact Us
+Services
+Digital Product Engineering
+AI/ML Engineering
+Data Engineering
+Cloud and DevOps Engineering
+Enterprise Platforms
+Resources
+Case Studies
+The Simform Blog
+News and Tech Insights
+Newsletter
+Ebooks
+
+Copyright © 2026 Simform. All Rights Reserved.
+
+|
+Privacy policy
+|
+Compliance

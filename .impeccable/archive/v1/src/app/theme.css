@@ -1,0 +1,10 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@source '../';
+@source '../../../packages/ui';
+@theme inline {
+  --color-marici: var(--color-brand);
+  --color-canvas: var(--color-surface);
+  --font-sans: var(--font-open-sans);
+  --font-heading: var(--font-poppins);
+}

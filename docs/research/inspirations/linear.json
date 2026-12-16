@@ -1,0 +1,622 @@
+{
+  "name": "linear",
+  "url": "https://linear.app/",
+  "status": 200,
+  "title": "Linear – Plan, build, and review software",
+  "text": "Skip to content →\nIntroducing the new Linear\nThe place where your team builds.\nSee announcement\n→\nProduct\nResources\nCustomers\nPricing\nNow\nContact\nLog in\nSign up\nWhere your teams plan,\nbuild, and review software\nGet started\nRequest a demo\nNew\nWorkbench\n→\nHome\nIssues\nDocuments\nPulse\nFavorites\nTrip summary\nStaff notes\nWorkspace\nHome\nAutomations\nInitiatives\nProjects\nMore\nYour teams\nProduct\nHome\nAutomations\nInitiatives\nProjects\nMore\nProduct\nTrip summary\nOverview\nActivity\nSignals\nIssues\nAutopilot On\nAgent\nTrip summary\n\nImprovements to the trip summary card whole en-route\n\nIn Progress\nHigh\nkarri\n3 members\nOct 9th\nDec ’26\nProduct\nResources\nTrip summary feedback\nGeneral feedback\nSurvey data\nDirection\n\nThe trip summary is the last thing a rider sees, and right now it’s the screen that sends the most people to support. They can’t tell why the fare changed, the receipt crawls on a bad connection, and there’s no obvious way to flag a problem.\n\nWe want riders to close the app knowing exactly what they paid for. First up: a clear fare breakdown and receipts that work offline. After that, reporting an issue straight from the trip.\n\nIssue\nChat\nCode\nYour Windows PC\n\nTrip summary build this\n\nrideshare/rider-app\nOpus 5.5 High\nTrip summary\n\nPOWERING MORE THAN 50,000 COMPANIES\n\nBuild on a shared foundation.\nStructured context for your software factory.\nIntake\nPlan\nBuild\nReview\nBeta\n\nSignals. Understand\nwhat your customers actually want.\n\nDocuments. Turn ideas into concrete\nspecs, PRDs, and shared context.\n\nProduct OKRs\nMobile Apps\nENG-893\niOS onboarding\nENG-895\nImprove app performance\nENG-812\nRefresh navigation\nPlatform improvements\n\nIssues, projects, initiatives. A clear\nhierarchy to organize product work.\n\nThe best place to build with AI.\nStart, steer, and review agent work.\nBeta\n\nWorkbench. A cloud IDE for all your agents. A single focused interface to start, steer, and review agent work.\n\nLinear Code. A cloud coding agent\nthat already knows the work.\n\nWith Linear’s context and coordination layer, we see our productivity materially improving.\n\nChintan Turakhia\nSenior Director, AI-Native Engineering, Coinbase\n\nYou have a choice between moving fast and moving with care. Linear helps us have both.\n\nZack Reneau-Wedeen\nHead of Product, Sierra\nReview more than just code.\nUnderstand what’s changed and why.\nBeta\n\nReview Agent. Go beyond code. Automatically review\nchanges against the original intent and work behind it.\n\nGuided Reviews & Diffs. A clear path through complex\nchanges, with the issues and discussions behind them.\n\nSelf-driving product operations.\nAutomate recurring workstreams.\nComing soon\n\nAutopilot. Ready-made workflows for triage, projects,\nand code review that keep work moving.\n\nAutomations. Run routine work across Linear and Slack,\non a schedule or based on triggers.\n\nA platform you can build on\nIntegrations\nConnect tools like Slack, GitHub, Figma, and Sentry to bring user feedback, conversations, and technical context into Linear.\nLearn more\n→\nLinear MCP\nTake your context anywhere and provide your AI tools with secure access to your issues, projects, initiatives and more.\nLearn more\n→\nDeveloper platform\nBuild your own apps and agents on top of the Linear platform using the GraphQL API and TypeScript SDK.\nLearn more\n→\n\nEvery month that we’ve used Linear, we’ve been able to find and report more bugs and fix them faster.\n\nSam Sipe\nHead of Engineering, Scale\n\nOur speed is intense and Linear helps us be action biased.\n\nNik Koblov\nHead of Engineering, Ramp\n\nPowering over 50,000 of the world’s most innovative companies\n\nCustomer stories\n→\nBuilt for the future. Available today.\nGet started\nTalk to sales\nCore product\nSignals\nDocuments\nWorkbench\nLinear Code\nAgent platform\nReviews\nInsights\nFeatures\nLinear Asks\nMobile\nSecurity\nIntegrations\nPricing\nChangelog\nCompany\nAbout\nCustomers\nCareers\nBlog\nMethod\nQuality\nBrand\nResources\nSwitch\nDownload\nDocumentation\nDevelopers\nStatus\nEnterprise\nStartups\nConnect\nContact us\nCommunity\nX (Twitter)\nGitHub\nYouTube\nPrivacy\nTerms\nOther Policies\nDPA\nAUP",
+  "headings": [
+    {
+      "text": "Where your teams plan, build, and review software",
+      "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "size": "44px",
+      "weight": "590",
+      "color": "rgb(247, 248, 248)"
+    },
+    {
+      "text": "Build on a shared foundation. Structured context for your software factory.",
+      "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "size": "32px",
+      "weight": "590",
+      "color": "rgb(247, 248, 248)"
+    },
+    {
+      "text": "The best place to build with AI. Start, steer, and review agent work.",
+      "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "size": "32px",
+      "weight": "590",
+      "color": "rgb(247, 248, 248)"
+    },
+    {
+      "text": "Review more than just code. Understand what’s changed and why.",
+      "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "size": "32px",
+      "weight": "590",
+      "color": "rgb(247, 248, 248)"
+    },
+    {
+      "text": "Self-driving product operations. Automate recurring workstreams.",
+      "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "size": "32px",
+      "weight": "590",
+      "color": "rgb(247, 248, 248)"
+    },
+    {
+      "text": "A platform you can build on",
+      "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "size": "32px",
+      "weight": "590",
+      "color": "rgb(247, 248, 248)"
+    },
+    {
+      "text": "Built for the future. Available today.",
+      "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+      "size": "72px",
+      "weight": "510",
+      "color": "rgb(247, 248, 248)"
+    }
+  ],
+  "body": {
+    "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+    "background": "rgb(255, 255, 255)"
+  },
+  "links": [
+    {
+      "text": "Skip to content →",
+      "href": "https://linear.app/#skip-nav"
+    },
+    {
+      "text": "Introducing the new LinearThe new LinearThe place where your team buil",
+      "href": "https://linear.app/releases/2026"
+    },
+    {
+      "text": "Customers",
+      "href": "https://linear.app/customers"
+    },
+    {
+      "text": "Pricing",
+      "href": "https://linear.app/pricing"
+    },
+    {
+      "text": "Now",
+      "href": "https://linear.app/now"
+    },
+    {
+      "text": "Contact",
+      "href": "https://linear.app/contact"
+    },
+    {
+      "text": "Docs",
+      "href": "https://linear.app/docs"
+    },
+    {
+      "text": "Open app",
+      "href": "https://linear.app/login"
+    },
+    {
+      "text": "Log in",
+      "href": "https://linear.app/login"
+    },
+    {
+      "text": "Sign up",
+      "href": "https://linear.app/signup"
+    },
+    {
+      "text": "Get started",
+      "href": "https://linear.app/signup"
+    },
+    {
+      "text": "Request a demo",
+      "href": "https://linear.app/contact/demo"
+    },
+    {
+      "text": "Get started",
+      "href": "https://linear.app/signup"
+    },
+    {
+      "text": "Request a demo",
+      "href": "https://linear.app/contact/demo"
+    },
+    {
+      "text": "NewWorkbench→",
+      "href": "https://linear.app/workbench"
+    },
+    {
+      "text": "NewWorkbench→",
+      "href": "https://linear.app/workbench"
+    },
+    {
+      "text": "BetaSignals. Understand\nwhat your customers actually want.",
+      "href": "https://linear.app/signals"
+    },
+    {
+      "text": "Documents. Turn ideas into concrete\nspecs, PRDs, and shared context.",
+      "href": "https://linear.app/documents"
+    },
+    {
+      "text": "BetaWorkbench. A cloud IDE for all your agents. A single focused inter",
+      "href": "https://linear.app/workbench"
+    },
+    {
+      "text": "Linear Code. A cloud coding agent\nthat already knows the work.",
+      "href": "https://linear.app/code"
+    },
+    {
+      "text": "With Linear’s context and coordination layer, we see our productivity ",
+      "href": "https://linear.app/customers/coinbase"
+    },
+    {
+      "text": "You have a choice between moving fast and moving with care. Linear hel",
+      "href": "https://linear.app/customers/sierra"
+    },
+    {
+      "text": "With Linear’s context and coordination layer, we see our productivity ",
+      "href": "https://linear.app/customers/coinbase"
+    },
+    {
+      "text": "You have a choice between moving fast and moving with care. Linear hel",
+      "href": "https://linear.app/customers/sierra"
+    },
+    {
+      "text": "BetaReview Agent. Go beyond code. Automatically review\nchanges against",
+      "href": "https://linear.app/reviews"
+    },
+    {
+      "text": "Guided Reviews & Diffs. A clear path through complex\nchanges, with the",
+      "href": "https://linear.app/reviews"
+    },
+    {
+      "text": "Automations. Run routine work across Linear and Slack,\non a schedule o",
+      "href": "https://linear.app/docs/automations"
+    },
+    {
+      "text": "Learn more→",
+      "href": "https://linear.app/integrations"
+    },
+    {
+      "text": "Learn more→",
+      "href": "https://linear.app/docs/mcp"
+    },
+    {
+      "text": "Learn more→",
+      "href": "https://linear.app/developers"
+    },
+    {
+      "text": "Every month that we’ve used Linear, we’ve been able to find and report",
+      "href": "https://linear.app/customers/scale"
+    },
+    {
+      "text": "Our speed is intense and Linear helps us be action biased.Nik KoblovRa",
+      "href": "https://linear.app/customers/ramp"
+    },
+    {
+      "text": "Linear is excellent, just excellent. It has the right opinions for fas",
+      "href": "https://linear.app/customers/opendoor"
+    },
+    {
+      "text": "Every month that we’ve used Linear, we’ve been able to find and report",
+      "href": "https://linear.app/customers/scale"
+    },
+    {
+      "text": "Our speed is intense and Linear helps us be action biased.Nik KoblovHe",
+      "href": "https://linear.app/customers/ramp"
+    },
+    {
+      "text": "Customer stories→",
+      "href": "https://linear.app/customers"
+    },
+    {
+      "text": "Get started",
+      "href": "https://linear.app/signup"
+    },
+    {
+      "text": "Talk to sales",
+      "href": "https://linear.app/contact/sales"
+    },
+    {
+      "text": "Open app",
+      "href": "https://linear.app/login"
+    },
+    {
+      "text": "Download",
+      "href": "https://linear.app/download"
+    },
+    {
+      "text": "Signals",
+      "href": "https://linear.app/signals"
+    },
+    {
+      "text": "Documents",
+      "href": "https://linear.app/documents"
+    },
+    {
+      "text": "Workbench",
+      "href": "https://linear.app/workbench"
+    },
+    {
+      "text": "Linear Code",
+      "href": "https://linear.app/code"
+    },
+    {
+      "text": "Agent platform",
+      "href": "https://linear.app/agents"
+    },
+    {
+      "text": "Reviews",
+      "href": "https://linear.app/reviews"
+    },
+    {
+      "text": "Insights",
+      "href": "https://linear.app/insights"
+    },
+    {
+      "text": "Linear Asks",
+      "href": "https://linear.app/asks"
+    },
+    {
+      "text": "Mobile",
+      "href": "https://linear.app/mobile"
+    },
+    {
+      "text": "Security",
+      "href": "https://linear.app/security"
+    },
+    {
+      "text": "Integrations",
+      "href": "https://linear.app/integrations"
+    },
+    {
+      "text": "Pricing",
+      "href": "https://linear.app/pricing"
+    },
+    {
+      "text": "Changelog",
+      "href": "https://linear.app/changelog"
+    },
+    {
+      "text": "About",
+      "href": "https://linear.app/about"
+    },
+    {
+      "text": "Customers",
+      "href": "https://linear.app/customers"
+    },
+    {
+      "text": "Careers",
+      "href": "https://linear.app/careers"
+    },
+    {
+      "text": "Blog",
+      "href": "https://linear.app/now"
+    },
+    {
+      "text": "Method",
+      "href": "https://linear.app/method"
+    },
+    {
+      "text": "Quality",
+      "href": "https://linear.app/quality"
+    },
+    {
+      "text": "Brand",
+      "href": "https://linear.app/brand"
+    },
+    {
+      "text": "Switch",
+      "href": "https://linear.app/switch"
+    },
+    {
+      "text": "Download",
+      "href": "https://linear.app/download"
+    },
+    {
+      "text": "DocumentationDocs",
+      "href": "https://linear.app/docs"
+    },
+    {
+      "text": "Developers",
+      "href": "https://linear.app/developers"
+    },
+    {
+      "text": "Status",
+      "href": "https://linearstatus.com/"
+    },
+    {
+      "text": "Enterprise",
+      "href": "https://linear.app/enterprise"
+    },
+    {
+      "text": "Startups",
+      "href": "https://linear.app/startups"
+    },
+    {
+      "text": "Contact us",
+      "href": "https://linear.app/contact"
+    },
+    {
+      "text": "Community",
+      "href": "https://linear.app/join-slack"
+    },
+    {
+      "text": "X (Twitter)",
+      "href": "https://x.com/linear"
+    },
+    {
+      "text": "GitHub",
+      "href": "https://github.com/linear"
+    },
+    {
+      "text": "YouTube",
+      "href": "https://www.youtube.com/@linear"
+    },
+    {
+      "text": "Privacy",
+      "href": "https://linear.app/privacy"
+    },
+    {
+      "text": "Terms",
+      "href": "https://linear.app/terms"
+    },
+    {
+      "text": "Other Policies",
+      "href": "https://linear.app/legal"
+    },
+    {
+      "text": "DPA",
+      "href": "https://linear.app/dpa"
+    },
+    {
+      "text": "AUP",
+      "href": "https://linear.app/legal/aup"
+    },
+    {
+      "text": "Privacy",
+      "href": "https://linear.app/privacy"
+    },
+    {
+      "text": "Terms",
+      "href": "https://linear.app/terms"
+    },
+    {
+      "text": "Other Policies",
+      "href": "https://linear.app/legal"
+    },
+    {
+      "text": "DPA",
+      "href": "https://linear.app/dpa"
+    },
+    {
+      "text": "AUP",
+      "href": "https://linear.app/legal/aup"
+    }
+  ],
+  "animations": [
+    {
+      "animation": "none",
+      "transition": "color",
+      "duration": "0.1s"
+    },
+    {
+      "animation": "none",
+      "transition": "stroke-dashoffset",
+      "duration": "0.1s"
+    },
+    {
+      "animation": "none",
+      "transition": "color",
+      "duration": "0.1s"
+    },
+    {
+      "animation": "vJC9Aa_frameSettle",
+      "transition": "all",
+      "duration": "0s"
+    },
+    {
+      "animation": "none",
+      "transition": "border-color, background",
+      "duration": "0.1s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background",
+      "duration": "0.1s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background",
+      "duration": "0.1s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background",
+      "duration": "0.1s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background",
+      "duration": "0.1s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background",
+      "duration": "0.1s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background",
+      "duration": "0.1s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background",
+      "duration": "0.1s"
+    },
+    {
+      "animation": "none",
+      "transition": "border, background-color, color, box-shadow, opacity, filter, transform",
+      "duration": "0.16s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background",
+      "duration": "0.1s"
+    },
+    {
+      "animation": "none",
+      "transition": "border, background-color, color, box-shadow, opacity, filter, transform",
+      "duration": "0.16s"
+    },
+    {
+      "animation": "none",
+      "transition": "all",
+      "duration": "0.16s"
+    },
+    {
+      "animation": "none",
+      "transition": "all",
+      "duration": "0.16s"
+    },
+    {
+      "animation": "_1pOi_G_enter",
+      "transition": "all",
+      "duration": "0s"
+    },
+    {
+      "animation": "_1pOi_G_enter",
+      "transition": "all",
+      "duration": "0s"
+    },
+    {
+      "animation": "_1pOi_G_enter",
+      "transition": "all",
+      "duration": "0s"
+    },
+    {
+      "animation": "_1pOi_G_enter",
+      "transition": "all",
+      "duration": "0s"
+    },
+    {
+      "animation": "_1pOi_G_enter",
+      "transition": "all",
+      "duration": "0s"
+    },
+    {
+      "animation": "_1pOi_G_enter",
+      "transition": "all",
+      "duration": "0s"
+    },
+    {
+      "animation": "_1pOi_G_enter",
+      "transition": "all",
+      "duration": "0s"
+    },
+    {
+      "animation": "_1pOi_G_enter",
+      "transition": "all",
+      "duration": "0s"
+    }
+  ],
+  "media": [
+    {
+      "tag": "IMG",
+      "src": "https://webassets.linear.app/images/ornj730p/production/f79251b06e9edeeacbf2875384defe629e000b3c-352x352.png?w=72&q=95&auto=format&dpr=2",
+      "alt": "Avatar of Karri"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://webassets.linear.app/images/ornj730p/production/835fa19a98f9cd22cfb8da73cc921aa1027edeb6-2048x2048.png?w=72&q=95&auto=format&dpr=2",
+      "alt": "Avatar of Julian"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://webassets.linear.app/images/ornj730p/production/265a1c61a0335e4df0248ea38bf642ebb3693bda-2264x2256.jpg?w=72&q=95&auto=format&dpr=2",
+      "alt": "Avatar of Romain"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://webassets.linear.app/images/ornj730p/production/4d081a7a9ee2575014ab150f2d74cc3e2266a937-300x300.jpg?w=72&q=95&auto=format&dpr=2",
+      "alt": "Avatar of Tuomas"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/3207388a-ad25-4170-db43-45aae8f59400/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/7b4c7309-4527-4bb0-3cb1-9d1598d20c00/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/b453ec5b-54ad-4c0b-f2cd-a70087a74a00/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/5f10c76a-a41b-47c8-a722-343f83c75700/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/805bfd78-92ee-4ab6-556a-09e84e208c00/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/7f64a10d-f7ba-4380-47f7-abe3e507de00/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/d01b1e6f-84d2-450b-bcd5-445138b8bb00/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/0ab30179-dd6d-40e4-9aef-cab87ee80100/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/3018ee5f-6318-4683-ebcb-89cb9e701800/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/73d3a421-540b-4573-f5f6-728dabedf800/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/35368d65-dcd8-46db-1e2c-9a0aa259dc00/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/1b90dff7-5542-4ee4-3f44-8ceeb5712c00/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/761b755f-289b-41ca-0d14-f2b325326100/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/08d12c9b-622d-46c5-a298-f11530b45700/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/62c639a3-808d-4cb5-ad9a-425ffcf28f00/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/ea6fb955-3db0-4e3d-6317-2a8447cc5800/f=auto,fit=scale-down,metadata=none",
+      "alt": ""
+    }
+  ],
+  "embeds": []
+}

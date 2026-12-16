@@ -1,0 +1,682 @@
+{
+  "name": "cta-marquee",
+  "url": "https://21st.dev/@lyanchouss/components/cta-with-text-marquee",
+  "status": 200,
+  "title": "CTA with Text Marquee | Community Components | 21st",
+  "text": "Library\nProduct\nPricing\nSearch\n⌘K\nLog in\nGet 21st free\nLibrary\nButtons\nCTA with Text Marquee\n\nLiana Pepanyan\n\nCTA with Text Marquee\n\nButtons\n•\n1.2K\n\nCopy prompt\nPreview\nAbout\n\nCall-to-action section for daliagents.com with a scrolling marquee of Dali Agents service lanes, inviting visitors to start with one fixed-scope agent.\n\nBuilt with React and Tailwind. Copy the prompt and paste it into Claude Code, Cursor or Lovable: your agent adds CTA with Text Marquee to your project and fits it to your theme.\n\nCode\n\nHow CTA with Text Marquee is used: the demo's code. The component's own source comes with a free account.\n\nUsage.tsx\n\nimport CTAWithVerticalMarquee  from \"@/components/ui/cta-with-text-marquee\";\n\nexport default function DemoOne() {\n  return <CTAWithVerticalMarquee />;\n}\n\nAuthor\n@lyanchouss\nCategory\nButtons\nPublished\n10/1/2025\nMore by Liana Pepanyan\nView all\nDock\n488\nHero Minimalism\n424\nCTA with Marquee\n411\nLogin / Signup\n230\nDark Grid\n227\nProcessing Card\n209\nBlueprint Shader Grid\n140\nFallback Card\n122\nMore in Buttons\nView all\nTide — Animated Download Button with Progress Ring\n45\nGulp — Animated Delete Button with Undo\n63\nButton Group\n18\nParachute — Animated Download Button with Progress\n19\nButton\n200\nButton\n19\nHero Button\n30\nButton\n75\nExplore more\n\nPart of Dali Agents — browse the full library on 21st.dev.\n\nButton components2043\nMarquee components113\nTypography components450\nSaaS components311\nCTA components501",
+  "headings": [
+    {
+      "text": "CTA with Text Marquee",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "32px",
+      "weight": "600",
+      "color": "oklch(0.17 0.005 286)"
+    },
+    {
+      "text": "Code",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "16px",
+      "weight": "500",
+      "color": "oklch(0.17 0.005 286)"
+    },
+    {
+      "text": "More by Liana Pepanyan",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "20px",
+      "weight": "500",
+      "color": "oklch(0.17 0.005 286)"
+    },
+    {
+      "text": "More in Buttons",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "20px",
+      "weight": "500",
+      "color": "oklch(0.17 0.005 286)"
+    },
+    {
+      "text": "Explore more",
+      "font": "Inter, \"Inter Fallback\", system-ui, sans-serif",
+      "size": "18px",
+      "weight": "600",
+      "color": "oklch(0.17 0.005 286)"
+    }
+  ],
+  "body": {
+    "font": "\"General Sans\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif, \"General Sans\", Arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "background": "oklch(0.985 0.001 286)"
+  },
+  "links": [
+    {
+      "text": "Pricing",
+      "href": "https://21st.dev/pricing"
+    },
+    {
+      "text": "Library",
+      "href": "https://21st.dev/community/components"
+    },
+    {
+      "text": "Buttons",
+      "href": "https://21st.dev/community/components/s/button"
+    },
+    {
+      "text": "Liana Pepanyan",
+      "href": "https://21st.dev/@lyanchouss"
+    },
+    {
+      "text": "Preview",
+      "href": "https://cdn.21st.dev/lyanchouss/cta-with-text-marquee/default/bundle.1759339049804.html"
+    },
+    {
+      "text": "View all",
+      "href": "https://21st.dev/@lyanchouss"
+    },
+    {
+      "text": "View all",
+      "href": "https://21st.dev/community/components/s/button"
+    },
+    {
+      "text": "Dali Agents",
+      "href": "https://21st.dev/@lyanchouss/library/daliagents"
+    },
+    {
+      "text": "Button components2043",
+      "href": "https://21st.dev/community/components/s/button"
+    },
+    {
+      "text": "Marquee components113",
+      "href": "https://21st.dev/community/components/s/marquee"
+    },
+    {
+      "text": "Typography components450",
+      "href": "https://21st.dev/community/components/s/typography"
+    },
+    {
+      "text": "SaaS components311",
+      "href": "https://21st.dev/community/components/s/saas"
+    },
+    {
+      "text": "CTA components501",
+      "href": "https://21st.dev/community/components/s/cta"
+    },
+    {
+      "text": "Backed by YC",
+      "href": "https://www.ycombinator.com/companies/21st"
+    },
+    {
+      "text": "Library",
+      "href": "https://21st.dev/community/components"
+    },
+    {
+      "text": "21st AI",
+      "href": "https://21st.dev/ai"
+    },
+    {
+      "text": "Design Bug Bot",
+      "href": "https://21st.dev/design-bug-bot"
+    },
+    {
+      "text": "CLI & MCP",
+      "href": "https://21st.dev/mcp"
+    },
+    {
+      "text": "Pricing",
+      "href": "https://21st.dev/pricing"
+    },
+    {
+      "text": "Components",
+      "href": "https://21st.dev/community/components"
+    },
+    {
+      "text": "Templates",
+      "href": "https://21st.dev/community/templates"
+    },
+    {
+      "text": "Themes",
+      "href": "https://21st.dev/community/themes"
+    },
+    {
+      "text": "Apps",
+      "href": "https://21st.dev/community/apps"
+    },
+    {
+      "text": "Icons",
+      "href": "https://21st.dev/community/icons"
+    },
+    {
+      "text": "What's new",
+      "href": "https://21st.dev/changelog"
+    },
+    {
+      "text": "Publish",
+      "href": "https://21st.dev/publish"
+    },
+    {
+      "text": "Contact",
+      "href": "mailto:support@21st.dev"
+    },
+    {
+      "text": "Privacy",
+      "href": "https://21st.dev/privacy"
+    },
+    {
+      "text": "Terms",
+      "href": "https://21st.dev/terms"
+    },
+    {
+      "text": "X (Twitter)",
+      "href": "https://x.com/21st_dev"
+    },
+    {
+      "text": "GitHub",
+      "href": "https://github.com/21st-dev"
+    },
+    {
+      "text": "Libraries",
+      "href": "https://21st.dev/community/libraries"
+    },
+    {
+      "text": "Aceternity UI",
+      "href": "https://21st.dev/@manuarora700/library/aceternity-ui"
+    },
+    {
+      "text": "Magic UI",
+      "href": "https://21st.dev/@dillionverma/library/magic-ui"
+    },
+    {
+      "text": "shadcn/ui",
+      "href": "https://21st.dev/@shadcn/library/shadcn-ui"
+    },
+    {
+      "text": "Origin UI",
+      "href": "https://21st.dev/@originui/library/origin-ui"
+    },
+    {
+      "text": "Geist",
+      "href": "https://21st.dev/@shugar/library/geist"
+    },
+    {
+      "text": "Kokonut UI",
+      "href": "https://21st.dev/@kokonutd/library/kokonut-ui"
+    },
+    {
+      "text": "8bitcn",
+      "href": "https://21st.dev/@theorcdev/library/8bitcn"
+    },
+    {
+      "text": "Kibo UI",
+      "href": "https://21st.dev/@haydenbleasel/library/kibo-ui"
+    },
+    {
+      "text": "ReUI",
+      "href": "https://21st.dev/@sean0205/library/reui"
+    },
+    {
+      "text": "HextaUI",
+      "href": "https://21st.dev/@preetsuthar17/library/hextaui"
+    },
+    {
+      "text": "Components by category",
+      "href": "https://21st.dev/community/components"
+    },
+    {
+      "text": "Accordions",
+      "href": "https://21st.dev/community/components/s/accordion"
+    },
+    {
+      "text": "AI Chats",
+      "href": "https://21st.dev/community/components/s/ai-chat"
+    },
+    {
+      "text": "Alerts",
+      "href": "https://21st.dev/community/components/s/alert"
+    },
+    {
+      "text": "Animated Heroes",
+      "href": "https://21st.dev/community/components/s/animated-hero"
+    },
+    {
+      "text": "Announcements",
+      "href": "https://21st.dev/community/components/s/announcement"
+    },
+    {
+      "text": "Avatars",
+      "href": "https://21st.dev/community/components/s/avatar"
+    },
+    {
+      "text": "Backgrounds",
+      "href": "https://21st.dev/community/components/s/background"
+    },
+    {
+      "text": "Badges",
+      "href": "https://21st.dev/community/components/s/badge"
+    },
+    {
+      "text": "Borders",
+      "href": "https://21st.dev/community/components/s/border"
+    },
+    {
+      "text": "Buttons",
+      "href": "https://21st.dev/community/components/s/button"
+    },
+    {
+      "text": "Calendars",
+      "href": "https://21st.dev/community/components/s/calendar"
+    },
+    {
+      "text": "Calls to Action",
+      "href": "https://21st.dev/community/components/s/cta"
+    },
+    {
+      "text": "Cards",
+      "href": "https://21st.dev/community/components/s/card"
+    },
+    {
+      "text": "Carousels",
+      "href": "https://21st.dev/community/components/s/carousel"
+    },
+    {
+      "text": "Charts & Data Viz",
+      "href": "https://21st.dev/community/components/s/data-visualization"
+    },
+    {
+      "text": "Checkboxes",
+      "href": "https://21st.dev/community/components/s/checkbox"
+    },
+    {
+      "text": "Clients",
+      "href": "https://21st.dev/community/components/s/clients"
+    },
+    {
+      "text": "Comparisons",
+      "href": "https://21st.dev/community/components/s/comparison"
+    },
+    {
+      "text": "Cursors",
+      "href": "https://21st.dev/community/components/s/cursor"
+    },
+    {
+      "text": "Dashboards",
+      "href": "https://21st.dev/community/components/s/dashboard"
+    },
+    {
+      "text": "Date Pickers",
+      "href": "https://21st.dev/community/components/s/date-picker"
+    },
+    {
+      "text": "Dialogs / Modals",
+      "href": "https://21st.dev/community/components/s/modal"
+    },
+    {
+      "text": "Docks",
+      "href": "https://21st.dev/community/components/s/dock"
+    },
+    {
+      "text": "Dropdowns",
+      "href": "https://21st.dev/community/components/s/dropdown"
+    },
+    {
+      "text": "Empty States",
+      "href": "https://21st.dev/community/components/s/empty-state"
+    },
+    {
+      "text": "FAQs",
+      "href": "https://21st.dev/community/components/s/faq"
+    },
+    {
+      "text": "Features",
+      "href": "https://21st.dev/community/components/s/features"
+    },
+    {
+      "text": "File Trees",
+      "href": "https://21st.dev/community/components/s/file-tree"
+    },
+    {
+      "text": "File Uploads",
+      "href": "https://21st.dev/community/components/s/upload-download"
+    },
+    {
+      "text": "Footers",
+      "href": "https://21st.dev/community/components/s/footer"
+    },
+    {
+      "text": "Forms",
+      "href": "https://21st.dev/community/components/s/form"
+    },
+    {
+      "text": "Galleries",
+      "href": "https://21st.dev/community/components/s/gallery"
+    },
+    {
+      "text": "Globes",
+      "href": "https://21st.dev/community/components/s/globe"
+    },
+    {
+      "text": "Gradients",
+      "href": "https://21st.dev/community/components/s/gradient"
+    },
+    {
+      "text": "Grids & Bento",
+      "href": "https://21st.dev/community/components/s/grid"
+    },
+    {
+      "text": "Heroes",
+      "href": "https://21st.dev/community/components/s/hero"
+    },
+    {
+      "text": "Hooks",
+      "href": "https://21st.dev/community/components/s/hook"
+    },
+    {
+      "text": "Icons",
+      "href": "https://21st.dev/community/components/s/icon"
+    },
+    {
+      "text": "Images",
+      "href": "https://21st.dev/community/components/s/image"
+    },
+    {
+      "text": "Inputs",
+      "href": "https://21st.dev/community/components/s/input"
+    },
+    {
+      "text": "Isometric",
+      "href": "https://21st.dev/community/components/s/isometric"
+    },
+    {
+      "text": "Links",
+      "href": "https://21st.dev/community/components/s/link"
+    },
+    {
+      "text": "Lists",
+      "href": "https://21st.dev/community/components/s/list"
+    },
+    {
+      "text": "Maps",
+      "href": "https://21st.dev/community/components/s/map"
+    },
+    {
+      "text": "Marquees",
+      "href": "https://21st.dev/community/components/s/marquee"
+    },
+    {
+      "text": "Menus",
+      "href": "https://21st.dev/community/components/s/menu"
+    },
+    {
+      "text": "Navigation Menus",
+      "href": "https://21st.dev/community/components/s/navigation-menu"
+    },
+    {
+      "text": "Notifications",
+      "href": "https://21st.dev/community/components/s/notification"
+    },
+    {
+      "text": "Numbers",
+      "href": "https://21st.dev/community/components/s/number"
+    },
+    {
+      "text": "Onboarding",
+      "href": "https://21st.dev/community/components/s/onboarding"
+    },
+    {
+      "text": "Paginations",
+      "href": "https://21st.dev/community/components/s/pagination"
+    },
+    {
+      "text": "Popovers",
+      "href": "https://21st.dev/community/components/s/popover"
+    },
+    {
+      "text": "Pricing Sections",
+      "href": "https://21st.dev/community/components/s/pricing-section"
+    },
+    {
+      "text": "Profiles",
+      "href": "https://21st.dev/community/components/s/profile"
+    },
+    {
+      "text": "Progress",
+      "href": "https://21st.dev/community/components/s/progress"
+    },
+    {
+      "text": "Radio Groups",
+      "href": "https://21st.dev/community/components/s/radio-group"
+    },
+    {
+      "text": "Scroll Areas",
+      "href": "https://21st.dev/community/components/s/scroll-area"
+    }
+  ],
+  "animations": [
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.2s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "background-color, color, box-shadow, filter, scale",
+      "duration": "0.18s, 0.18s, 0.18s, 0.18s, 0.12s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity, transform, -webkit-backdrop-filter, backdrop-filter",
+      "duration": "0.2s, 0.2s, 0s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity",
+      "duration": "0.5s"
+    },
+    {
+      "animation": "none",
+      "transition": "opacity",
+      "duration": "0.5s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+      "duration": "0.15s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    },
+    {
+      "animation": "none",
+      "transition": "transform, translate, scale, rotate",
+      "duration": "0.3s"
+    }
+  ],
+  "media": [
+    {
+      "tag": "IMG",
+      "src": "https://daliagents.com/og-mark.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=1080,quality=75,format=webp/https://cdn.21st.dev/lyanchouss/cta-with-text-marquee/default/preview.1759339049804.png",
+      "alt": "CTA with Text Marquee preview"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/lyanchouss/dock/default/preview.1759592925726.png",
+      "alt": "Dock "
+    },
+    {
+      "tag": "IMG",
+      "src": "https://daliagents.com/og-mark.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/lyanchouss/hero-minimalism/default/preview.1785602015747.png",
+      "alt": "Hero Minimalism"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://daliagents.com/og-mark.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/lyanchouss/cta-with-marquee/default/preview.1759331424506.png",
+      "alt": "CTA with Marquee"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://daliagents.com/og-mark.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/lyanchouss/login-signup/default/preview.1785602015747.png",
+      "alt": "Login / Signup"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://daliagents.com/og-mark.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/lyanchouss/dark-grid/default/preview.1760138599724.png",
+      "alt": "Dark Grid"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://daliagents.com/og-mark.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/lyanchouss/processing-card/default/preview.1758602377997.png",
+      "alt": "Processing Card"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://daliagents.com/og-mark.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/user_2xFgBhIEcC8WVjxizPEzB14AOkb/asd/default/preview.1756894585457.png",
+      "alt": "Blueprint Shader Grid"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://daliagents.com/og-mark.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/lyanchouss/fallback-card/default/preview.1758602065436.png",
+      "alt": "Fallback Card"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://daliagents.com/og-mark.png",
+      "alt": ""
+    },
+    {
+      "tag": "IMG",
+      "src": "https://cdn.21st.dev/cdn-cgi/image/fit=scale-down,width=384,quality=75,format=webp/https://cdn.21st.dev/codeandchill/tide-download-button/default/preview.1796410150792-1ef01122-2e9d-4d57-88df-8d8cd04373e1.png",
+      "alt": "Tide — Animated Download Button with Progress Ring"
+    },
+    {
+      "tag": "IMG",
+      "src": "https://vucvdpamtrjkzmubwlts.supabase.co/storage/v1/render/image/public/users/user_3Me5K7hJYFk6bdafD6KUNANiRie/avatar.png?width=40&height=40&resize=cover&quality=75",
+      "alt": ""
+    }
+  ],
+  "embeds": [
+    "https://cdn.21st.dev/lyanchouss/cta-with-text-marquee/default/bundle.1759339049804.html"
+  ]
+}
