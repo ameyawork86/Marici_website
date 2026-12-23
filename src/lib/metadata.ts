@@ -21,7 +21,7 @@ export function pageMetadata(
           url: "/opengraph-image",
           width: 1200,
           height: 630,
-          alt: "Marici — Great software. No borders.",
+          alt: "Marici: great software, no borders",
         },
       ],
     },

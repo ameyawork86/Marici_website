@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "connect-with-us",
     "growth-engine",
     "devops-assessment",
+    "ai-development",
     "microsoft-practice",
     "python-development-services",
     "privacy-policy",

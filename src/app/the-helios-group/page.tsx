@@ -6,8 +6,8 @@ import { groupBrands } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(
-  "The Helios Group",
-  "Get to know the connected engineering businesses and distinct perspectives in the Helios ecosystem.",
+  "The Helios Group: software companies in US, EU, India",
+  "Marici is part of the Helios Group: five software companies in the US, India, the Netherlands, Finland and Switzerland, building software since 2006.",
   "/the-helios-group",
 );
 
@@ -16,8 +16,8 @@ export default function Group() {
     <>
       <PageHero
         crumbs={[{ label: "The Helios Group" }]}
-        title="Distinct perspectives. Connected expertise."
-        lead="A group of engineering businesses with different audiences and a shared interest in helping good ideas become useful software."
+        title="The Helios Group"
+        lead="Founded in 2006, the Helios Group has five software companies on three continents. They share one engineering center in Vadodara, India, and one way of working: a local lead for every client and a team the client chooses."
         image="earth-night"
         imageAlt="City lights across the Earth seen from orbit"
       />
@@ -28,8 +28,8 @@ export default function Group() {
             title="Meet the wider ecosystem."
             aside={
               <p>
-                Marici brings a remote-first perspective. Our sister brands connect that approach to regional experience, broader
-                engineering practices and specialist products.
+                Marici serves the United States and Canada from Seattle. The group also runs RaDelta, an accelerator and investment
+                arm, and SOL BI, a generative AI product for business intelligence.
               </p>
             }
           />

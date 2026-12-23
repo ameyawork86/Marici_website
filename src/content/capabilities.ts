@@ -1,7 +1,7 @@
 import type { StockImage } from "./images";
 
 export type Capability = {
-  slug: "microsoft-practice" | "python-development-services";
+  slug: "ai-development" | "microsoft-practice" | "python-development-services";
   name: string;
   title: string;
   description: string;
@@ -17,6 +17,69 @@ export type Capability = {
 };
 
 export const capabilities: Record<Capability["slug"], Capability> = {
+  "ai-development": {
+    slug: "ai-development",
+    name: "AI consulting and development",
+    title: "AI that does real work inside your business.",
+    description:
+      "AI consulting and development for US companies: AI audits, AI integration, custom AI solutions and AI agents. From Marici in Seattle, part of the Helios Group.",
+    lead: "Marici helps US and Canadian companies add AI to the systems they already run. We audit what you have, connect AI to your data and tools, and build custom AI where ready-made products fall short.",
+    intro: "Start with one business problem, not with a model.",
+    body: "Most AI projects stall on data, access and ownership, not on the model. We start with an AI audit of your processes, data and current tools. Then we pick one use case with a clear owner and a result you can measure, prove it on your own data, and take it to production with security, monitoring and cost controls.",
+    image: "workshop",
+    imageAlt: "A team mapping ideas on a whiteboard during a workshop",
+    items: [
+      {
+        title: "AI audit and readiness assessment",
+        text: "A review of your processes, data quality, security and current AI tools. You get a ranked list of use cases, the risks for each and a costed plan.",
+        image: "sticky-notes",
+      },
+      {
+        title: "AI integration",
+        text: "Connect large language models and AI services to your CRM, ERP, help desk and internal tools through secure APIs, with your existing access rules.",
+        image: "dashboard-laptop",
+      },
+      {
+        title: "AI in your existing product",
+        text: "Add AI features to the web, mobile or enterprise app you already have: smart search, summaries, data extraction from documents and an in-app assistant.",
+        image: "mobile-ui",
+      },
+      {
+        title: "Custom AI solutions and agents",
+        text: "Assistants that answer from your own documents (RAG), AI agents that act through tools you approve, machine learning and computer vision.",
+        image: "code-dark",
+      },
+    ],
+    tags: ["AI audit", "AI integration", "Generative AI", "RAG", "AI agents", "Machine learning", "Azure OpenAI", "Amazon Bedrock", "Python"],
+    faq: [
+      {
+        question: "What AI services does Marici offer?",
+        answer:
+          "Marici Technology Solutions, a Seattle software company in the Helios Group, offers AI audits and readiness assessments, AI integration with your existing systems, AI features for products you already run, and custom AI solutions such as assistants and AI agents. Teams can start in as little as 3 weeks.",
+      },
+      {
+        question: "What is an AI audit?",
+        answer:
+          "An AI audit shows where AI can help your business and what stands in the way. Marici reviews your processes, data quality, security, current AI tools and costs. You get a ranked list of use cases, the risks for each and a plan with cost and time.",
+      },
+      {
+        question: "Can you add AI to software we already have?",
+        answer:
+          "Yes. Marici adds AI features to existing web, mobile and enterprise applications through APIs, without a rebuild. Common features are smart search, document summaries, data extraction from forms and an assistant that answers from your own content.",
+      },
+      {
+        question: "How do you keep our data safe when we use AI?",
+        answer:
+          "We choose the model setup per use case: commercial APIs on terms that exclude training on your data, AI services in your own cloud account, or self-hosted open models. Access follows your existing permissions, and answers are logged with their sources.",
+      },
+      {
+        question: "How does a first AI project start?",
+        answer:
+          "With a short AI audit and one use case. We prove it on your own data, then agree scope, cost and timeline in writing before the production build. You sign with a US company and work with a US lead.",
+      },
+    ],
+    stories: ["iot-based-predictive-analytics-solution", "communicator-application-for-fleet-drivers-and-managers"],
+  },
   "microsoft-practice": {
     slug: "microsoft-practice",
     name: "Microsoft practice",
@@ -30,7 +93,7 @@ export const capabilities: Record<Capability["slug"], Capability> = {
     items: [
       {
         title: "Dynamics 365",
-        text: "Business workflow customisation, integrations and application support around your operational requirements.",
+        text: "Business workflow customization, integrations and application support around your operational requirements.",
         image: "dashboard-laptop",
       },
       {
@@ -44,7 +107,7 @@ export const capabilities: Record<Capability["slug"], Capability> = {
         image: "code-desk",
       },
       {
-        title: "Modernisation planning",
+        title: "Modernization planning",
         text: "Understand older integrations, dependencies and migration options before committing to change.",
         image: "sticky-notes",
       },
@@ -91,7 +154,7 @@ export const capabilities: Record<Capability["slug"], Capability> = {
         image: "dashboard-laptop",
       },
       {
-        title: "Modernisation & support",
+        title: "Modernization & support",
         text: "Understand an existing Python codebase, plan upgrades and improve the parts that create delivery friction.",
         image: "focused-work",
       },

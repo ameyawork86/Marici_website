@@ -30,13 +30,13 @@ export const stories: Story[] = [
     title: "Smarter manufacturing, from machine to cloud.",
     industry: "Manufacturing",
     description:
-      "Modernising fabrication software with connected operations, predictive analytics and remote management.",
+      "Modernizing fabrication software with connected operations, predictive analytics and remote management.",
     image: "/images/manufacturing.webp",
     imageAlt:
       "CNC fabrication machine from the original Marici manufacturing story",
     technologies: [".NET", "Entity Framework", "SQL Server", "IoT"],
     challenge:
-      "A fabrication business needed to modernise machine software, bring operations together in the cloud and improve how production data informed decisions.",
+      "A fabrication business needed to modernize machine software, bring operations together in the cloud and improve how production data informed decisions.",
     approach: [
       "Built a touch-enabled interface with role-based access.",
       "Connected production data, component management and waste-control workflows.",
@@ -58,7 +58,7 @@ export const stories: Story[] = [
     imageAlt: "Consumer electronics from the original Marici commerce story",
     technologies: ["Magento", "React Native", "AWS"],
     challenge:
-      "An electronics retailer’s existing commerce platform struggled with product management, traffic and customisation. The retailer wanted a mobile experience supported by a more flexible commerce backend.",
+      "An electronics retailer’s existing commerce platform struggled with product management, traffic and customization. The retailer wanted a mobile experience supported by a more flexible commerce backend.",
     approach: [
       "Aligned the delivery team around the retailer’s operating processes and requirements.",
       "Built the mobile interface in React Native with a Magento backend.",

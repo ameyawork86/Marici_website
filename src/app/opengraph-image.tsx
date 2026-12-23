@@ -1,8 +1,12 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
-export const alt = "Marici — Great software. No borders.";
+export const alt = "Marici: great software, no borders";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export default function Image() {
+export default async function Image() {
+  const font = (file: string) => readFile(join(process.cwd(), "public", "fonts", file));
+  const [regular, semibold] = await Promise.all([font("poppins-0.ttf"), font("poppins-2.ttf")]);
   return new ImageResponse(
     <div
       style={{
@@ -14,7 +18,7 @@ export default function Image() {
         flexDirection: "column",
         justifyContent: "center",
         padding: "80px",
-        fontFamily: "sans-serif",
+        fontFamily: "Poppins",
         position: "relative",
       }}
     >
@@ -57,6 +61,12 @@ export default function Image() {
         }}
       />
     </div>,
-    size,
+    {
+      ...size,
+      fonts: [
+        { name: "Poppins", data: regular, weight: 400, style: "normal" },
+        { name: "Poppins", data: semibold, weight: 600, style: "normal" },
+      ],
+    },
   );
 }

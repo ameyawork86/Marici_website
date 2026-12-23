@@ -8,8 +8,9 @@ import { CtaBand } from "@/components/interactive/cta-band";
 import { StoryCard } from "@/components/cards/story-card";
 import type { Capability } from "@/content/capabilities";
 import { stories } from "@/content/stories";
+import { FaqSchema } from "@/components/ui/faq-schema";
 
-/** Shared layout for the Microsoft and Python capability pages. */
+/** Shared layout for the AI, Microsoft and Python capability pages. */
 export function CapabilityPage({ page }: { page: Capability }) {
   const related = page.stories.map((slug) => stories.find((story) => story.slug === slug)).filter((s) => s !== undefined);
   return (
@@ -61,9 +62,10 @@ export function CapabilityPage({ page }: { page: Capability }) {
         <div className="container faq-layout">
           <div>
             <h2 id="faq-title">A little more context.</h2>
-            <p className="muted">Questions we often hear before a {page.name} engagement.</p>
+            <p className="muted">Questions we often hear before a project starts.</p>
           </div>
           <Faq items={page.faq} />
+          <FaqSchema items={page.faq} />
         </div>
       </section>
 

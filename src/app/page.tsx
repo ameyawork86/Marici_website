@@ -13,17 +13,21 @@ import { ProcessStepper } from "@/components/interactive/process-stepper";
 import { HoverList } from "@/components/interactive/hover-list";
 import { CtaBand } from "@/components/interactive/cta-band";
 import { InsightCard } from "@/components/cards/insight-card";
-import { industries, insightCovers, remoteFaq } from "@/content/site";
+import { homeFaq, industries, insightCovers } from "@/content/site";
+import { FaqSchema } from "@/components/ui/faq-schema";
 import { stories } from "@/content/stories";
 import { insights, readingTime } from "@/content/insights";
 import { pageMetadata } from "@/lib/metadata";
 
-export const metadata = pageMetadata(
-  "Remote engineering teams that work on your clock",
-  "Dedicated remote engineering teams and offshore development centres, arranged around your working day, your backlog and your definition of done.",
-);
+export const metadata = {
+  ...pageMetadata(
+    "Offshore development center for US companies",
+    "A Seattle software company with a dedicated engineering team in India and a US lead. AI, cloud and custom software. US contract, real time zone overlap.",
+  ),
+  title: { absolute: "Marici | Offshore Development Center for US Companies" },
+};
 
-const headline = "An engineering team that works on your clock.";
+const headline = "Your offshore development team, run from Seattle.";
 
 export default function Home() {
   const [featured, ...more] = insights;
@@ -37,12 +41,13 @@ export default function Home() {
               <SplitWords text={headline} />
             </h1>
             <p className="lead hero__rise" style={{ ["--d" as string]: "520ms" }}>
-              Marici builds dedicated remote teams and offshore development centres that plan, review and ship inside your
-              process, with working hours arranged around yours.
+              Marici Technology Solutions is a Seattle software company and part of the Helios Group. We build dedicated
+              engineering teams, AI systems and custom software for companies in the United States and Canada. You sign with a
+              US company and work with a US lead. Our engineers in India build your product.
             </p>
             <div className="button-row hero__rise" style={{ ["--d" as string]: "620ms" }}>
-              <ButtonLink href="/connect-with-us">Start a conversation</ButtonLink>
-              <TextLink href="/customer-stories">See our work</TextLink>
+              <ButtonLink href="/connect-with-us">Get a team proposal</ButtonLink>
+              <TextLink href="/customer-stories">See customer stories</TextLink>
             </div>
           </div>
           <TimeDial />
@@ -70,7 +75,7 @@ export default function Home() {
           <SectionHead
             id="services-title"
             title="From your next idea to your next release."
-            aside={<p>Five ways to add engineering capacity, shape a product or fix the way it ships.</p>}
+            aside={<p>Six ways to add engineering capacity, add AI, shape a product or fix the way it ships.</p>}
           />
           <ServicesStack />
         </div>
@@ -117,6 +122,11 @@ export default function Home() {
           />
           <HoverList
             items={[
+              {
+                title: "AI development",
+                text: "AI audits, AI integration, custom AI and agents.",
+                href: "/ai-development",
+              },
               {
                 title: "Microsoft practice",
                 text: "Dynamics 365, Microsoft 365, SharePoint and .NET.",
@@ -176,12 +186,13 @@ export default function Home() {
         <div className="container faq-layout">
           <div>
             <h2 id="faq-title">Before the first conversation.</h2>
-            <p className="muted">A few straight answers about working with a remote team.</p>
+            <p className="muted">Straight answers about Marici, offshore teams and AI.</p>
             <ButtonLink href="/connect-with-us?intent=expert" variant="outline">
               Ask us something else
             </ButtonLink>
           </div>
-          <Faq items={remoteFaq.slice(0, 4)} />
+          <Faq items={homeFaq} />
+          <FaqSchema items={homeFaq} />
         </div>
       </section>
 

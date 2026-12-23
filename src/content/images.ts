@@ -1,5 +1,5 @@
 /**
- * Stand-in photography from Unsplash (hot-linked under the Unsplash licence) until
+ * Stand-in photography from Unsplash (hot-linked under the Unsplash license) until
  * approved Marici team and project photos exist. Every id was checked to resolve
  * (HTTP 200) on 2026-12-16 and to show the subject its key names. No photo shows a
  * person presented as a named Marici employee or client. The Photo component falls

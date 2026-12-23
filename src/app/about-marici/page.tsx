@@ -8,8 +8,8 @@ import { groupBrands } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(
-  "About Marici",
-  "We believe distance should never get in the way of good work. Meet the thinking behind our remote-first approach.",
+  "About Marici, a Seattle software company",
+  "Marici is a Seattle software company that runs dedicated engineering teams for US businesses. Part of the Helios Group, building software since 2006.",
   "/about-marici",
 );
 
@@ -25,8 +25,8 @@ export default function About() {
     <>
       <PageHero
         crumbs={[{ label: "About Marici" }]}
-        title="Different places. A shared way of thinking."
-        lead="We’re a tech-loving bunch who believe the only truly local thing is the planet."
+        title="About Marici"
+        lead="Marici Technology Solutions is a software company in Seattle, Washington. We help US and Canadian companies grow with dedicated remote engineering teams, and we share the Helios Group's engineering center in India and its 200+ engineers and specialists."
         image="team-table"
         imageAlt="Colleagues working together around a shared table"
       >

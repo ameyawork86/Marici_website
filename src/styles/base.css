@@ -1,4 +1,13 @@
 /* ------------------------------------------------------------------ */
+/* Font: Poppins for every text (overrides the brand-token families)   */
+/* ------------------------------------------------------------------ */
+
+:root:root {
+  --font-body: var(--font-poppins), Poppins, system-ui, sans-serif;
+  --font-display: var(--font-poppins), Poppins, system-ui, sans-serif;
+}
+
+/* ------------------------------------------------------------------ */
 /* Reset and document                                                  */
 /* ------------------------------------------------------------------ */
 

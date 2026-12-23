@@ -47,17 +47,17 @@ typography:
     lineHeight: 1.25
     letterSpacing: "-0.02em"
   lead:
-    fontFamily: "Open Sans, sans-serif"
+    fontFamily: "Poppins, sans-serif"
     fontSize: "clamp(19px, 1.45vw, 22px)"
     fontWeight: 400
     lineHeight: 1.6
   body:
-    fontFamily: "Open Sans, sans-serif"
+    fontFamily: "Poppins, sans-serif"
     fontSize: "17px"
     fontWeight: 400
     lineHeight: 1.7
   small:
-    fontFamily: "Open Sans, sans-serif"
+    fontFamily: "Poppins, sans-serif"
     fontSize: "14px"
     fontWeight: 400
     lineHeight: 1.6
@@ -145,7 +145,7 @@ Tokens live in `packages/brand-tokens/marici.css` (rendered authority); `marici.
 
 ## Typography
 
-Poppins 500/600/700 for display, controls and labels; Open Sans 400/600 for reading. Both are served locally through `next/font/local`.
+Poppins for everything (group decision, December 2026): 400 for reading, 500/600/700 for display, controls and labels. Served locally through `next/font/local`.
 
 - **Hero** only on the home page; **display** for inner-page h1; **headline** for h2; **title** for h3.
 - Body is 17px / 1.7 with paragraphs capped at 68 characters. Lead copy uses the lead step.

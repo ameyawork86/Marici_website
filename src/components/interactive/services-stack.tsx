@@ -9,6 +9,7 @@ import { LineArt } from "@/components/sections/line-art";
 
 const linkLabels: Record<string, string> = {
   "remote-development": "Explore remote development",
+  "ai-development": "Explore AI development",
   "growth-engine": "Explore Growth Engine",
   "devops-assessment": "Take the DevOps assessment",
   "microsoft-practice": "Explore the Microsoft practice",

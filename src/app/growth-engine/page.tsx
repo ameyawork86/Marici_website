@@ -7,8 +7,8 @@ import { CtaBand } from "@/components/interactive/cta-band";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(
-  "Growth Engine",
-  "Product thinking, practical engineering and the right people to help start-ups and enterprises take their next step.",
+  "Startup MVP and enterprise development",
+  "From MVP to enterprise scale. Marici helps US startups launch faster and helps enterprises modernize with dedicated teams, consulting and QA.",
   "/growth-engine",
 );
 
@@ -54,7 +54,7 @@ export default function GrowthEngine() {
               {
                 id: "enterprise",
                 title: "Enterprise Enabler",
-                text: "Keep the business moving while making room for what comes next. Modernisation needs context: we help you understand existing systems and plan change around your business.",
+                text: "Keep the business moving while making room for what comes next. Modernization needs context: we help you understand existing systems and plan change around your business.",
                 image: "office-floor",
                 imageAlt: "An open office floor with people at their desks",
                 more: (

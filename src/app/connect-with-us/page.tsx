@@ -3,10 +3,11 @@ import { Arrow } from "@helios/ui";
 import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { ContactForm } from "@/components/interactive/contact-form";
 import { pageMetadata } from "@/lib/metadata";
+import { addressLine, companyInfo } from "@/content/site";
 
 export const metadata = pageMetadata(
-  "Connect with us",
-  "Tell Marici about your next project, engineering challenge, start-up or partnership idea.",
+  "Contact Marici in Seattle",
+  "Contact Marici Technology Solutions, 1420 Terry Ave #502, Seattle. Call (206) 618-3647 or send your project brief and get a team proposal.",
   "/connect-with-us",
 );
 
@@ -22,6 +23,13 @@ export default function Contact() {
             info@marici.io
             <Arrow diagonal />
           </a>
+          <address className="contact__address">
+            <strong>{companyInfo.legalName}</strong>
+            <br />
+            {addressLine}
+            <br />
+            <a href={companyInfo.phoneHref}>{companyInfo.phone}</a>
+          </address>
           <div className="contact__next">
             <h2>What happens next</h2>
             <ol>

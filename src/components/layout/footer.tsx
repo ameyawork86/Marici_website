@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Arrow } from "@helios/ui";
-import { groupBrands, services } from "@/content/site";
+import { addressLine, companyInfo, groupBrands, services } from "@/content/site";
 import { FooterRidges } from "./footer-ridges";
 
 const company = [
@@ -65,12 +65,15 @@ export function Footer() {
       </div>
       <div className="container site-footer__offices">
         <p>
-          <strong>Remote-first</strong>
-          Teams across locations and time zones, working on your clock.
+          <strong>{companyInfo.legalName}</strong>
+          {addressLine}
+          <br />
+          <a href={companyInfo.phoneHref}>{companyInfo.phone}</a>
         </p>
         <p>
-          <strong>Part of the Helios group</strong>
-          Connected to the group’s wider engineering businesses.
+          <strong>Part of the Helios Group</strong>
+          Building software since 2006, with 200+ engineers and specialists in the US, India, the Netherlands, Finland and
+          Switzerland.
         </p>
       </div>
       <div className="site-footer__ridges">
@@ -78,7 +81,7 @@ export function Footer() {
       </div>
       <div className="site-footer__base">
         <div className="container site-footer__base-inner">
-          <p>© {new Date().getFullYear()} Marici. Part of the Helios group.</p>
+          <p>© {new Date().getFullYear()} Marici. Part of the Helios Group.</p>
           <ul>
             {legal.map((link) => (
               <li key={link.href}>

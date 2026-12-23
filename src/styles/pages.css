@@ -385,6 +385,16 @@
   padding-bottom: 2px;
 }
 
+.contact__address {
+  font-style: normal;
+  line-height: 1.6;
+  color: var(--color-ink-soft);
+}
+
+.contact__address a {
+  color: inherit;
+}
+
 .contact__next {
   width: 100%;
   display: grid;

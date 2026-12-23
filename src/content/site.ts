@@ -1,6 +1,28 @@
 import type { ImageSource, StockImage } from "./images";
 
 /* ------------------------------------------------------------------ */
+/* Company facts (one source for footer, contact page and schema)      */
+/* ------------------------------------------------------------------ */
+
+export const companyInfo = {
+  name: "Marici",
+  legalName: "Marici Technology Solutions",
+  street: "1420 Terry Ave #502",
+  city: "Seattle",
+  region: "Washington",
+  regionCode: "WA",
+  postalCode: "98101",
+  country: "US",
+  phone: "(206) 618-3647",
+  phoneHref: "tel:+12066183647",
+  phoneE164: "+1-206-618-3647",
+  email: "info@marici.io",
+} as const;
+
+/** The address on one line, for footers and answers. */
+export const addressLine = `${companyInfo.street}, ${companyInfo.city}, ${companyInfo.region} ${companyInfo.postalCode}`;
+
+/* ------------------------------------------------------------------ */
 /* Navigation                                                          */
 /* ------------------------------------------------------------------ */
 
@@ -18,7 +40,8 @@ export const navGroups: NavGroup[] = [
     label: "What we do",
     intro: "Ways to add engineering capacity, shape a product or fix delivery.",
     items: [
-      { label: "Remote development", description: "Dedicated teams and offshore development centres", href: "/remote-development" },
+      { label: "Remote development", description: "Dedicated teams and offshore development centers", href: "/remote-development" },
+      { label: "AI development", description: "AI audits, AI integration, custom AI and agents", href: "/ai-development" },
       { label: "Growth Engine", description: "Start-up launchpad and enterprise enabler", href: "/growth-engine" },
       { label: "DevOps assessment", description: "A five-question look at your delivery workflow", href: "/devops-assessment" },
     ],
@@ -85,11 +108,22 @@ export const services: Service[] = [
     title: "Remote development",
     line: "Your team, without the borders.",
     description:
-      "A dedicated engineering team or an offshore development centre that works inside your process: your backlog, your reviews, your definition of done.",
-    covers: ["Dedicated teams", "Offshore development centre", "Time-shifted delivery", "Digital specialists"],
+      "A dedicated engineering team or an offshore development center that works inside your process: your backlog, your reviews, your definition of done.",
+    covers: ["Dedicated teams", "Offshore development center", "Time-shifted delivery", "Digital specialists"],
     image: "team-pairing",
     imageAlt: "Two engineers reviewing code together at a desk",
     drawing: "rings",
+  },
+  {
+    slug: "ai-development",
+    title: "AI development",
+    line: "AI that does real work inside your business.",
+    description:
+      "AI audits, AI integration with the systems you already run, AI features for your product, and custom AI solutions such as assistants and AI agents.",
+    covers: ["AI audit and readiness", "AI integration", "AI in your product", "Custom AI and agents"],
+    image: "dashboard-laptop",
+    imageAlt: "A laptop showing a data dashboard",
+    drawing: "grid",
   },
   {
     slug: "growth-engine",
@@ -97,7 +131,7 @@ export const services: Service[] = [
     line: "From what-if to what's next.",
     description:
       "Product thinking and engineering for a start-up's first version, or for an established business making room for its next move.",
-    covers: ["Proof of concept", "Product discovery", "Modernisation", "Team scale-up"],
+    covers: ["Proof of concept", "Product discovery", "Modernization", "Team scale-up"],
     image: "sticky-notes",
     imageAlt: "Sticky notes on a wall during a planning workshop",
     drawing: "rise",
@@ -110,7 +144,7 @@ export const services: Service[] = [
       "Five questions about how your code reaches production, how you recover and who owns what. A starting point for a better delivery conversation.",
     covers: ["Build and release", "Observability", "Recovery", "Runbooks and handovers"],
     image: "server-rack",
-    imageAlt: "Rows of servers in a data centre",
+    imageAlt: "Rows of servers in a data center",
     drawing: "loop",
   },
   {
@@ -119,7 +153,7 @@ export const services: Service[] = [
     line: "Make your Microsoft systems work together.",
     description:
       "Dynamics 365, Microsoft 365, SharePoint and .NET engineering, shaped around the workflows your people use every day.",
-    covers: ["Dynamics 365", "SharePoint & Microsoft 365", ".NET applications", "Modernisation planning"],
+    covers: ["Dynamics 365", "SharePoint & Microsoft 365", ".NET applications", "Modernization planning"],
     image: "office-glass",
     imageAlt: "A bright open-plan office with glass meeting rooms",
     drawing: "grid",
@@ -185,10 +219,10 @@ export const models: Model[] = [
     note: "Work continues after your day ends, with a written handover before the next.",
   },
   {
-    name: "Offshore development centre",
+    name: "Offshore development center",
     short: "ODC",
     description:
-      "A dedicated engineering team and delivery environment that extends your own organisation.",
+      "A dedicated engineering team and delivery environment that extends your own organization.",
     fit: "For sustained product development and long-term capacity.",
     team: [[7, 15]],
     note: "A dedicated team with a fixed overlap window for planning and reviews.",
@@ -243,11 +277,39 @@ export const processSteps: ProcessStep[] = [
 /* FAQ, group brands, covers                                           */
 /* ------------------------------------------------------------------ */
 
+/** Home page FAQ: short, self-contained answers that name Marici (answer engines quote these). */
+export const homeFaq = [
+  {
+    question: "What is Marici?",
+    answer:
+      "Marici Technology Solutions is a software development company in Seattle, Washington, and part of the Helios Group. It provides offshore development centers, staff augmentation, AI development and cloud services to companies in the United States and Canada.",
+  },
+  {
+    question: "What is an offshore development center?",
+    answer:
+      "An offshore development center (ODC) is a dedicated engineering team in another country that works only for your company. With Marici, you contract with a US company, the team works from the Helios Group's engineering center in India, and a US-based lead keeps delivery on track.",
+  },
+  {
+    question: "How much does an offshore development team cost?",
+    answer:
+      "Cost depends on roles, seniority and team size. Offshore teams in India usually cost much less than hiring the same roles in the US. Marici gives you a written monthly price per role before you start.",
+  },
+  {
+    question: "Who owns the code and IP?",
+    answer: "You do. All code, designs and documentation belong to you, as set out in your contract with Marici.",
+  },
+  {
+    question: "Does Marici offer AI consulting and AI development?",
+    answer:
+      "Yes. Marici runs AI audits, integrates AI with the systems you already use, adds AI features to existing products and builds custom AI solutions such as assistants and AI agents. Engineers from the Helios Group can start in as little as 3 weeks.",
+  },
+];
+
 export const remoteFaq = [
   {
-    question: "How does an offshore development centre work?",
+    question: "How does an offshore development center work?",
     answer:
-      "An ODC is a dedicated team and development environment that extends your organisation. Together we define roles, infrastructure, access, ways of working and ownership before delivery starts.",
+      "An ODC is a dedicated team and development environment that extends your organization. Together we define roles, infrastructure, access, ways of working and ownership before delivery starts.",
   },
   {
     question: "Can Marici work alongside our existing engineers?",
@@ -271,27 +333,37 @@ export const remoteFaq = [
   },
 ];
 
-/** Sister brands in the revamp plan's scope (RaDelta and SwissHelios are not part of it). */
+/** The Helios Group: five software companies plus RaDelta and SOL BI (group facts sheet, December 2026). */
 export const groupBrands = [
   {
     name: "Helios Solutions",
-    description: "The group's flagship: software engineering and technology services.",
+    description: "Vadodara, India. The group's engineering center, founded in 2006. Clients worldwide.",
     url: "https://www.heliossolutions.co/",
   },
   {
     name: "Helios Benelux",
-    description: "A regional connection for businesses in the Netherlands and Belgium.",
+    description: "Nieuwegein, Netherlands. Serves the Netherlands, Belgium and Luxembourg.",
     url: "https://heliosbenelux.nl/",
   },
   {
     name: "Nordic Helios",
-    description: "Dedicated remote teams and technology consulting for Nordic companies.",
+    description: "Tampere, Finland. Serves Finland, Sweden, Norway and Denmark.",
     url: "https://nordichelios.com/",
   },
   {
+    name: "Swiss Helios",
+    description: "Epalinges, Switzerland. Serves Switzerland and the DACH region.",
+    url: "https://swisshelios.com/",
+  },
+  {
     name: "SOL BI",
-    description: "Business intelligence that answers questions about your data in plain language.",
+    description: "A generative AI product that answers questions about your business data in plain language.",
     url: "https://solbi.ai/",
+  },
+  {
+    name: "RaDelta",
+    description: "The group's accelerator and investment arm. Funding, services for equity, or both, for early-stage startups.",
+    url: "https://www.heliossolutions.co/helios-group/",
   },
 ];
 
@@ -309,7 +381,7 @@ export const storyCovers: Record<string, { src: ImageSource; alt: string }> = {
 export const insightCovers: Record<string, { src: StockImage; alt: string }> = {
   "designing-a-remote-team-that-works-as-one": { src: "video-call", alt: "A laptop showing a video meeting with several participants" },
   "before-you-add-another-developer": { src: "sticky-notes", alt: "Sticky notes on a planning wall" },
-  "a-better-first-conversation-about-devops": { src: "server-rack", alt: "Servers in a data centre" },
+  "a-better-first-conversation-about-devops": { src: "server-rack", alt: "Servers in a data center" },
   "the-first-thirty-days-of-an-engineering-engagement": { src: "team-pairing", alt: "Two engineers working through code together" },
   "choosing-an-offshore-development-model": { src: "wall-clocks", alt: "A wall of clocks showing different times" },
   "ai-assisted-engineering-with-clear-boundaries": { src: "code-dark", alt: "Code on a dark screen" },

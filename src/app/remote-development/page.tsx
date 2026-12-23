@@ -1,4 +1,5 @@
 import { Faq } from "@helios/ui";
+import { FaqSchema } from "@/components/ui/faq-schema";
 import { ButtonLink, TextLink } from "@/components/ui/button";
 import { Photo } from "@/components/ui/photo";
 import { SectionHead } from "@/components/ui/section-head";
@@ -13,8 +14,8 @@ import { stories } from "@/content/stories";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(
-  "Remote development",
-  "Dedicated remote engineering teams and offshore development centres, built around your product and ways of working.",
+  "Offshore development center services",
+  "Build a dedicated offshore development center with a US partner. Turnkey teams, infrastructure and DevOps for distributed work. Start in as little as 3 weeks.",
   "/remote-development",
 );
 
@@ -55,7 +56,7 @@ export default function RemoteDevelopment() {
         <div className="container statement">
           <h2>More than capacity. A real extension of your team.</h2>
           <div className="statement__body">
-            <p className="lead">An offshore development centre should bring people closer to the work.</p>
+            <p className="lead">An offshore development center should bring people closer to the work.</p>
             <p>
               We agree how we’ll plan, communicate, review and deliver before we write the first line of code. Whether you need
               a fully distributed team or a hybrid model, your context shapes the engagement.
@@ -135,6 +136,7 @@ export default function RemoteDevelopment() {
             <p className="muted">Straight answers on ODCs, time zones, security and getting started.</p>
           </div>
           <Faq items={remoteFaq} />
+          <FaqSchema items={remoteFaq} />
         </div>
       </section>
 
