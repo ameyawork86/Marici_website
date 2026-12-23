@@ -863,3 +863,128 @@
     right: 0;
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Card deal (components/ui/card-deal.tsx): cards dealt into a grid    */
+/* on the wind as you scroll. Geometry and motion are set by script.   */
+/* ------------------------------------------------------------------ */
+
+.card-deal {
+  position: relative;
+}
+
+.card-deal__pane {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+}
+
+.card-deal__layer {
+  position: absolute;
+  inset: 0;
+}
+
+.card-deal__shade,
+.card-deal__light {
+  pointer-events: none;
+}
+
+.card-deal__light {
+  opacity: var(--form);
+  background: radial-gradient(
+    circle 34vmax at var(--gx, 50%) var(--gy, 50%),
+    color-mix(in srgb, var(--tint) 90%, white) 0%,
+    color-mix(in srgb, var(--tint) 45%, transparent) 38%,
+    transparent 70%
+  );
+}
+
+.card-deal__3d,
+.card-deal__stage,
+.card-deal__card,
+.card-deal__strip {
+  transform-style: preserve-3d;
+}
+
+.card-deal__stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.card-deal__card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  will-change: transform;
+}
+
+.card-deal__strip {
+  position: absolute;
+  top: 0;
+  height: 100%;
+}
+
+.card-deal__slice {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+
+.card-deal__flat {
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+
+/* The landed card is a pointer target for its link. */
+.card-deal__hit {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: auto;
+  border-radius: inherit;
+}
+
+/* Keyboard and screen-reader index of the card links: hidden until a link in it has focus. */
+.card-deal__index ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card-deal__index a {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.card-deal__index a:focus-visible {
+  z-index: 2;
+  left: 50%;
+  bottom: 24px;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip: auto;
+  translate: -50% 0;
+  padding: 12px 22px;
+  border-radius: var(--radius-pill);
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-weight: 500;
+  box-shadow: var(--shadow-float);
+}
+
+/* The card whose link has keyboard focus in the index. */
+.card-deal__card[data-focus] .card-deal__flat {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+}

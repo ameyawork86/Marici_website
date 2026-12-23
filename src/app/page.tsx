@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { Faq } from "@helios/ui";
+import { Arrow, Faq } from "@helios/ui";
 import { ButtonLink, TextLink } from "@/components/ui/button";
 import { Photo } from "@/components/ui/photo";
 import { SectionHead } from "@/components/ui/section-head";
 import { SplitWords } from "@/components/sections/split-words";
-import { TimeDial } from "@/components/sections/time-dial";
+import { ScrollGradientReveal } from "@/components/ui/scroll-gradient-reveal";
 import { Marquee } from "@/components/interactive/marquee";
-import { ServicesStack } from "@/components/interactive/services-stack";
+import { ServicesDeal } from "@/components/sections/services-deal";
 import { StorySlideshow } from "@/components/interactive/story-slideshow";
 import { EngagementModels } from "@/components/interactive/engagement-models";
 import { ProcessStepper } from "@/components/interactive/process-stepper";
@@ -27,32 +27,65 @@ export const metadata = {
   title: { absolute: "Marici | Offshore Development Center for US Companies" },
 };
 
-const headline = "Your offshore development team, run from Seattle.";
+// Hero (21 Dec 2026): a scroll gradient reveal. The h1 keeps the page's search phrase
+// (offshore development for US companies); the answer paragraph and actions are unchanged
+// and appear once the reveal completes.
+const headline = "We redefined offshore development for US companies";
 
 export default function Home() {
   const [featured, ...more] = insights;
   const featuredCover = insightCovers[featured.slug];
   return (
     <>
-      <section className="hero">
-        <div className="container hero__grid">
-          <div className="hero__copy">
-            <h1 aria-label={headline}>
+      <ScrollGradientReveal
+        className="hero-reveal"
+        aria-labelledby="hero-title"
+        beforeColor="var(--color-surface)"
+        gradient={["var(--color-brand-wash)", "var(--color-brand)", "var(--color-brand-text)"]}
+        afterColor="var(--color-dark)"
+        scrollLength={2.4}
+        peek={0.07}
+        waveHeight={0.62}
+        waveWidth={0.26}
+        wavePosition={0.5}
+        softness={0.42}
+        grain={4}
+        smoothness={0.12}
+        before={
+          <div className="container hero-reveal__before">
+            <h1 id="hero-title" className="hero-reveal__title" aria-label={`${headline}, and we think you’ll like it.`}>
               <SplitWords text={headline} />
+              <span aria-hidden="true" className="hero-reveal__title-soft hero__rise" style={{ ["--d" as string]: "520ms" }}>
+                and we think you’ll like it.
+              </span>
             </h1>
-            <p className="lead hero__rise" style={{ ["--d" as string]: "520ms" }}>
+            <p className="hero-reveal__cue hero__rise" style={{ ["--d" as string]: "700ms" }}>
+              <span className="hero-reveal__cue-icon" aria-hidden="true">
+                <Arrow />
+              </span>
+              Scroll down to know our little secret…
+            </p>
+          </div>
+        }
+        after={
+          <div className="container hero-reveal__after on-dark">
+            <p className="hero-reveal__eyebrow">Our little secret</p>
+            <h2 className="hero-reveal__secret">
+              A Seattle software company with its own engineering team in India.
+              <span className="hero-reveal__secret-soft">One US contract. A US lead. Hours that overlap with yours.</span>
+            </h2>
+            <p className="lead">
               Marici Technology Solutions is a Seattle software company and part of the Helios Group. We build dedicated
               engineering teams, AI systems and custom software for companies in the United States and Canada. You sign with a
               US company and work with a US lead. Our engineers in India build your product.
             </p>
-            <div className="button-row hero__rise" style={{ ["--d" as string]: "620ms" }}>
+            <div className="button-row">
               <ButtonLink href="/connect-with-us">Get a team proposal</ButtonLink>
               <TextLink href="/customer-stories">See customer stories</TextLink>
             </div>
           </div>
-          <TimeDial />
-        </div>
-      </section>
+        }
+      />
 
       <Marquee label="Stories from" items={industries} />
 
@@ -70,16 +103,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section--mist" id="what-we-do" aria-labelledby="services-title">
-        <div className="container">
-          <SectionHead
-            id="services-title"
-            title="From your next idea to your next release."
-            aside={<p>Six ways to add engineering capacity, add AI, shape a product or fix the way it ships.</p>}
-          />
-          <ServicesStack />
-        </div>
-      </section>
+      <ServicesDeal />
 
       <section className="section" aria-labelledby="work-title">
         <div className="container">

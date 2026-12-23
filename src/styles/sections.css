@@ -1633,3 +1633,333 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Services deal (home "What we do"): the six services dealt into a    */
+/* grid on scroll, in Marici's colours. Layers read --p and --form     */
+/* from the card deal.                                                 */
+/* ------------------------------------------------------------------ */
+
+.services-deal__night {
+  background: var(--color-dark);
+}
+
+/* A coral sunrise rises from below as the cards land. */
+.services-deal__bloom {
+  position: absolute;
+  inset-inline: -20%;
+  bottom: 0;
+  height: 110svh;
+  opacity: calc(0.08 + var(--form) * 0.92);
+  translate: 0 calc((1 - var(--form)) * 18svh);
+}
+
+.services-deal__bloom-fill {
+  background: radial-gradient(
+    55% 62% at 50% 100%,
+    var(--color-brand-tint) 0%,
+    #ffb59e 16%,
+    #ff7a5c 32%,
+    var(--color-brand) 46%,
+    var(--color-brand-text) 64%,
+    #3a1a12 82%,
+    transparent 96%
+  );
+}
+
+/* The foot fades into the white section that follows. */
+.services-deal__foot {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 24svh;
+  opacity: clamp(0, (var(--form) - 0.6) * 2.5, 1);
+  background: linear-gradient(
+    180deg,
+    rgb(255 255 255 / 0) 0%,
+    rgb(255 255 255 / 0.1) 25%,
+    rgb(255 255 255 / 0.4) 55%,
+    rgb(255 255 255 / 0.85) 82%,
+    var(--color-bg) 100%
+  );
+}
+
+/* The section title: lifts, blurs and fades as the first card comes up. */
+.services-deal__intro {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 24px;
+  padding: 0 var(--gutter) 6svh;
+  text-align: center;
+  pointer-events: none;
+  opacity: clamp(0, 1 - (var(--p) - 0.01) * 11, 1);
+  translate: 0 calc(clamp(0, var(--p) - 0.01, 0.1) * -60svh);
+  filter: blur(calc(clamp(0, var(--p) - 0.01, 0.1) * 60px));
+}
+
+.services-deal__intro h2 {
+  max-width: 16ch;
+  color: var(--color-on-dark);
+  font-size: clamp(40px, 5.8vw, 84px);
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.services-deal__intro p {
+  max-width: 34ch;
+  color: var(--color-on-dark-muted);
+  font-size: clamp(18px, 1.45vw, 22px);
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
+/* One service card. Sized in container units so the type scales with the card. */
+.deal-card {
+  container-type: size;
+  width: 100%;
+  height: 100%;
+  background: var(--deal-bg, var(--color-bg));
+  color: var(--deal-ink, var(--color-ink));
+}
+
+.deal-card__top,
+.deal-card__body {
+  position: absolute;
+  inset-inline: 7cqw;
+}
+
+.deal-card__top {
+  top: 7cqw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.deal-card__body {
+  bottom: 7cqw;
+  display: grid;
+  gap: 2.6cqw;
+}
+
+.deal-card__num {
+  color: var(--deal-accent, var(--color-brand-text));
+  font-size: 3.8cqw;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.deal-card__go {
+  display: grid;
+  place-items: center;
+  width: 11cqw;
+  height: 11cqw;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--deal-ink, var(--color-ink)) 7%, transparent);
+  color: var(--deal-ink, var(--color-ink));
+  transition: background-color var(--dur-med) var(--ease-out), rotate var(--dur-med) var(--ease-out);
+}
+
+.deal-card__go svg {
+  width: 4.6cqw;
+  height: 4.6cqw;
+}
+
+.deal-card__title {
+  font-size: 7.6cqw;
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.deal-card__line {
+  max-width: 82%;
+  color: var(--deal-mute, var(--color-muted));
+  font-size: 4.3cqw;
+  line-height: 1.4;
+}
+
+/* Hovering a landed card lights its arrow in coral. */
+.card-deal__flat:has(.card-deal__hit:hover) .deal-card__go {
+  background: var(--color-brand);
+  rotate: 45deg;
+}
+
+/* ------------------------------------------------------------------ */
+/* Scroll gradient reveal (components/ui/scroll-gradient-reveal.tsx)   */
+/* and the home hero built on it (21 Dec 2026). A pinned screen: white */
+/* at first, then a coral hill rises into Marici dark.                 */
+/* ------------------------------------------------------------------ */
+.sgr {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.sgr__track {
+  position: relative;
+  width: 100%;
+}
+
+/* 100lvh = full screen height even when a phone's address bar hides. */
+.sgr__stage {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100lvh;
+  overflow: hidden;
+}
+
+.sgr__canvas,
+.sgr__fade {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.sgr__layer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding-top: var(--header-height);
+  padding-bottom: clamp(24px, 6vh, 64px);
+  will-change: opacity, transform;
+}
+
+/* Before: the promise, on white */
+/* Centred like the reference: a short block in the middle of the screen,
+   with the glow peeking up underneath it. */
+.hero-reveal__before {
+  display: grid;
+  gap: clamp(20px, 3.4vh, 32px);
+  justify-items: center;
+  text-align: center;
+}
+
+.hero-reveal__title {
+  max-width: 17ch;
+  margin-inline: auto;
+  font-size: clamp(34px, min(4.6vw, 7.6vh), 68px);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.hero-reveal__title-soft {
+  display: block;
+  margin-top: 0.1em;
+  color: var(--color-faint);
+}
+
+.hero-reveal__cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-muted);
+}
+
+.hero-reveal__cue-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--color-line-strong);
+  border-radius: 999px;
+  color: var(--color-brand-text);
+}
+
+.hero-reveal__cue-icon svg {
+  width: 18px;
+  height: 18px;
+  transform: rotate(90deg);
+  animation: cue-nudge 1.8s var(--ease-out) infinite;
+}
+
+@keyframes cue-nudge {
+  0%,
+  60%,
+  100% {
+    translate: 0 0;
+  }
+  30% {
+    translate: 0 5px;
+  }
+}
+
+/* After: the secret, on dark */
+.hero-reveal__after {
+  display: grid;
+  gap: clamp(14px, 2.4vh, 24px);
+  justify-items: center;
+  max-width: 62rem;
+  text-align: center;
+  color: var(--color-on-dark);
+}
+
+.hero-reveal__eyebrow {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-brand);
+}
+
+.hero-reveal__secret {
+  max-width: 20ch;
+  margin-inline: auto;
+  text-wrap: balance;
+  font-size: clamp(30px, min(4.2vw, 6.4vh), 64px);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  color: var(--color-on-dark);
+}
+
+.hero-reveal__secret-soft {
+  display: block;
+  margin-top: 0.3em;
+  font-size: 0.62em;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: var(--color-on-dark-muted);
+}
+
+.hero-reveal__after .lead {
+  max-width: 40em;
+  margin-inline: auto;
+  color: var(--color-on-dark-muted);
+}
+
+.hero-reveal__after .button-row {
+  margin-top: 4px;
+  justify-content: center;
+}
+
+@media (max-width: 640px) {
+  .hero-reveal__after .lead {
+    font-size: 16px;
+  }
+
+  /* Narrow screens: arrow above the hint, so the hint stays on one line. */
+  .hero-reveal__cue {
+    flex-direction: column;
+    gap: 10px;
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-reveal__cue-icon svg {
+    animation: none;
+  }
+}
